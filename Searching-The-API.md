@@ -29,6 +29,8 @@ An operator starts with a dollar sign, and allows you to perform more than just 
 |[$exists](#exists)|Matches values that match the given existence check.|
 
 ## $and
+_Syntax_: `{"$and": [{<expression1>}, {<expression2>}, ..., {<expressionN}]}`
+
 The `$and` joins query clauses with a logical **AND**.
 
 ```json
