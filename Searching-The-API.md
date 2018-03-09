@@ -12,6 +12,14 @@ You can enhance your searches by using operators in your document, a list of whi
 # Operators
 An operator starts with a dollar sign, and allows you to perform more than just equality checks on data.
 
+- [$and](#and)
+- [$or](#or)
+- [$gt](#gt)
+- [$gte](#gte)
+- [$lt](#lt)
+- [$lte](#lte)
+- [$eq](#eq)
+
 ## $and
 The `$and` operator takes an array of query documents, each of which will be joined by an "AND" clause.
 
