@@ -30,7 +30,7 @@ An attributes object is a collection of key-value pairs describing attributes in
 |attack|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |affinity|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |damageType|Enum&lt;[DamageType](#damage-types)&gt;|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|elementType|Enum&lt;[ElementType](#element-types)&lt;|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|elementType|Enum&lt;[ElementType](#element-types)&gt;|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementDamage|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementHidden|Boolean|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |sharpnessRed|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
