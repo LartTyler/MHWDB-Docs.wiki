@@ -4,3 +4,4 @@
     - [Operators](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#operators)
 - Endpoints
     - [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)
+- [API Terminology](https://github.com/LartTyler/MHWDB-Docs/wiki/Terminology)
