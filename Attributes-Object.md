@@ -113,3 +113,26 @@ A coating type is one of the following values:
 - Sleep
 - Blast
 - Power
+
+## Ammo Capacities
+Ammo capacities are an object whose key is the ammo type, and value is an array of capacities at certain levels. Possible ammo types are:
+
+- normal
+- pierce
+- spread
+- sticky
+- cluster
+- recover
+- paralysis
+- sleep
+- exhaust
+- flaming
+- water
+- freeze
+- thunder
+- dragon
+- slicing
+- wyvern
+- demon
+- armor
+- tranq
