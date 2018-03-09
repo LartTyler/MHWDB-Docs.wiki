@@ -136,3 +136,18 @@ Ammo capacities are an object whose key is the ammo type, and value is an array 
 - demon
 - armor
 - tranq
+
+## Deviations
+A deviation may be one of the following values:
+
+- None
+- Low
+- Average
+- High
+
+## Special Ammo Types
+A special ammo type may be one of the following values:
+
+- Wyvernblast
+- Wyvernheart
+- Wyvernsnipe
