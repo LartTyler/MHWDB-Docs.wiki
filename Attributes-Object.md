@@ -63,15 +63,15 @@ A damage type is one of the following values:
 ## Element Types
 An element type is one of the following values:
 
-- fire
-- water
-- ice
-- thunder
-- dragon
-- poison
-- paralysis
-- sleep
-- blast
+- Fire
+- Water
+- Ice
+- Thunder
+- Dragon
+- Poison
+- Paralysis
+- Sleep
+- Blast
 
 ## Boost Types
 A boost type is one of the following values:
@@ -84,15 +84,32 @@ A boost type is one of the following values:
 - Blunt Boost
 
 ## Shelling Types
-A shelling type is one of the following values:
+A shelling type is one of the following values, followed by a level indicator in the form "Lv#" (i.e. "Lv1").
 
-- Normal Lv1
-- Normal Lv2
-- Normal Lv3
-- Normal Lv4
-- Long Lv1
-- Long Lv2
-- Long Lv3
-- Long Lv4
-- Wide Lv1
-- Wide Lv2
+- Normal
+- Long
+- Wide
+
+## Phial Types
+A phial type is one of the following values:
+
+- Impact Phial
+- Element Phial 
+- Power Phial
+
+It may also be one of the following values, suffixed by a number (i.e. "Dragon Phial 300").
+
+- Dragon Phial
+- Exhaust Phial
+- Para Phial
+- Poison Phial
+
+## Coating Types
+A coating type is one of the following values:
+
+- Close Range
+- Paralysis
+- Poison
+- Sleep
+- Blast
+- Power
