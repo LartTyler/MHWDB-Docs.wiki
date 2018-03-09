@@ -19,7 +19,7 @@
 |skills|Collection&lt;[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)&gt;|A collection of skills that the armor provides|
 
 ## Armor Type
-Armor type can be one of the following values:
+An armor type is one of the following values:
 
 - head
 - chest
@@ -28,7 +28,7 @@ Armor type can be one of the following values:
 - legs
 
 ## Armor Rank
-Armor rank can be one of the following values:
+An armor rank is one of the following values:
 
 - low
 - high
