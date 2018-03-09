@@ -1,5 +1,5 @@
 ## Basic Info
-This API is currently in development. As such, some information may be incomplete or missing. Please feel free to contact me at <tyler@lartonoix.com>.
+This API is currently in development. As such, some information may be incomplete or missing. Please feel free to contact me at <tyler@lartonoix.com> with any feedback or requests!
 
 I'm not currently planning on rate limiting or otherwise restricting access to the API, so please use it respectfully. This is a hobby project that I'm maintaining out of my own pocket, and I'd like to keep it as open as possible.
 
