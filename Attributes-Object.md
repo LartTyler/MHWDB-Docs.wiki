@@ -10,3 +10,20 @@ An attributes object is a collection of key-value pairs describing attributes in
   }
 }
 ```
+
+# Possible Attributes
+|Name|Type|Restrictions|
+|:---|:---|:---|
+|health|Integer|None|
+|stamina|Integer|None|
+|slotsRank1|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / Weapons Only|
+|slotsRank2|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / Weapons Only|
+|slotsRank3|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / Weapons Only|
+|requiredGender|String|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
+|sharpnessBonus|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
+|damage|Integer|Weapons / [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
+|damageFire|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
+|damageWater|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
+|damageIce|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
+|damageThunder|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
+|damageDragon|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
