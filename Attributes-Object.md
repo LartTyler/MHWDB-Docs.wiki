@@ -29,8 +29,8 @@ An attributes object is a collection of key-value pairs describing attributes in
 |damageDragon|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
 |attack|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |affinity|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|damageType|Enum&lt;[DamageType](#damage-types)&gt;|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|elementType|Enum&lt;[ElementType](#element-types)&gt;|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|damageType|See [Damage Types](#damage-types)|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|elementType|See [Element Types](#element-types)|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementDamage|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementHidden|Boolean|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |sharpnessRed|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
@@ -39,13 +39,13 @@ An attributes object is a collection of key-value pairs describing attributes in
 |sharpnessGreen|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |sharpnessBlue|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |sharpnessWhite|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|boostType|Enum&lt;[BoostType](#boost-types)&gt;|Insect Glaive [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|shellingType|Enum&lt;[ShellingType](#shelling-types)&gt;|Gunlance [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|phialType|Enum&lt;[PhialType](#phial-types)&gt;|Switch Axe and Charge Blade [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|boostType|See [Boost Types](#boost-types)|Insect Glaive [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|shellingType|See [Shelling Types](#shelling-types)|Gunlance [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|phialType|See [Phial Types](#phial-types)|Switch Axe and Charge Blade [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |coatings|Array&lt;[CoatingType](#coating-types)&gt;|Bow [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |ammoCapacities|See [Ammo Capacities](#ammo-capacities)|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|deviation|Enum&lt;[Deviation](#deviations)&gt;|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|specialAmmo|Enum&lt;[SpecialAmmoType](#special-ammo-types)&gt;|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|deviation|See [Deviation](#deviations)|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|specialAmmo|See [Special Ammo Types](#special-ammo-types)|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |defense|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 |resistFire|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 |resistWater|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
