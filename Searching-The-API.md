@@ -21,6 +21,12 @@ An operator starts with a dollar sign, and allows you to perform more than just 
 |[$lt](#lt)|Matches values that are less than the specified value.|
 |[$lte](#lte)|Matches values that are less than or equal to the specified value.|
 |[$eq](#eq)|Matches values that are equal to the specified value.|
+|[$neq](#neq)|Matches values that are not equal to the specified value.|
+|[$in](#in)|Matches values that are equal to any of the values in the specified array.|
+|[$nin](#nin)|Matches values that are not equal to any of the values in the specified array.|
+|[$like](#like)|Matches values that match the provided comparison string.|
+|[$nlike](#nlike)|Matches values that do not match the provided comparison string.|
+|[$exists](#exists)|Matches values that match the given existence check.|
 
 ## $and
 The `$and` joins query clauses with a logical **AND**.
