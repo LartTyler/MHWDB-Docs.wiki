@@ -65,7 +65,7 @@ The `$or` joins query clauses with a logical **OR**.
 }
 ```
 
-The example above would return all armor that is high rank, or has a defense attribute of 40.
+The example above would match any entity where `rank = "high" OR attributes.defense = 40`.
 
 ## $gt
 The `$gt` operator matches values that are greater than the specified value.
@@ -78,7 +78,7 @@ The `$gt` operator matches values that are greater than the specified value.
 }
 ```
 
-The example above would return any armor where `attributes.defense > 40`.
+The example above would match any entity where `attributes.defense > 40`.
 
 ## $gte
 The `$gte` operator matches values that are greater than or equal to the specified value.
@@ -91,7 +91,7 @@ The `$gte` operator matches values that are greater than or equal to the specifi
 }
 ```
 
-The example above would return any armor where `attributes.defense >= 40`.
+The example above would match any entity where `attributes.defense >= 40`.
 
 ## $lt
 The `$lt` operator changes the field comparison to less than.
@@ -104,7 +104,7 @@ The `$lt` operator changes the field comparison to less than.
 }
 ```
 
-The example above would return any armor where `attributes.defense < 40`.
+The example above would match any entity where `attributes.defense < 40`.
 
 ## $lte
 The `$lte` operator matches values that are less than or equal to the specified value.
@@ -117,7 +117,7 @@ The `$lte` operator matches values that are less than or equal to the specified 
 }
 ```
 
-The example above would return any armor where `attributes.defense <= 40`.
+The example above would match any entity where `attributes.defense <= 40`.
 
 ## $eq
 The `$eq` operator matches values that are equal to the specified value.
@@ -128,4 +128,95 @@ The `$eq` operator matches values that are equal to the specified value.
 }
 ```
 
-The example above would return any armor where `attributes.defense = 40`.
+The example above would match any entity where `attributes.defense = 40`.
+
+## $neq
+The `$neq` operator is the negated form of [`$eq`](#eq), and matches values that are not equal to the specified value.
+
+```json
+{
+  "attributes.defense": 40
+}
+```
+
+The example above would match any entity where `attributes.defense != 40`.
+
+## $in
+The `$in` operator matches values that are equal to any value in the specified array.
+
+```json
+{
+  "rank": {
+    "$in": [
+      "high",
+      "g"
+    ]
+  }
+}
+```
+
+The example above would match any entity where `rank IN ("high", "g")`.
+
+## $nin
+The `$nin` operator is the negated form of [`$in`](#in), and matches any values that are not equal to any value in the specified array.
+
+```json
+{
+  "rank": {
+    "$nin": [
+      "low",
+      "high"
+    ]
+  }
+}
+```
+
+The example above would match any entity where `rank NOT IN ("low", "high")`.
+
+## $like
+The `$like` operator matches any value that matches the specified comparison string.
+
+A comparison string may contain any character allowable in a normal string, but treats the following characters as metacharacters.
+
+|Character|Description|
+|:---|:---|
+|`%`|Matches anything zero or more times|
+|`_`|Matches anything once|
+
+To use either character as their literal character and not a metacharacter, simply prefix them with a backslash, like so: `\%` or `\_`.
+
+```json
+{
+  "name": {
+    "$like": "Nergal%"
+  }
+}
+```
+
+The example above would match any entity where the name field begins with the string "Nergal" (`name LIKE "Nergal%"`).
+
+## $nlike
+The `$nlike` operator is the negated form of [`$like`](#like), and matches any value that does not match the specified comparison string. Please see the documentation for [`$like`](#like) for an explanation of comparison strings.
+
+```json
+{
+  "name": {
+    "$nlike": "Nergal%"
+  }
+}
+```
+
+The example above would match any entity where the name field does not begin with "Nergal" (`name NOT LIKE "Nergal%"`).
+
+## $exists
+The `$exists` operator matches subfield existence. When the value of `$exists` is `true`, it will match any entity that has the specified field. When it is false, it will match any entity that does _not_ have the specified field.
+
+```json
+{
+  "attributes.slotsRank2": {
+    "$exists": true
+  }
+}
+```
+
+The example above would match any entity that has the provided field (or, in other words, where `attributes.slotsRank2 IS NOT NULL`).
