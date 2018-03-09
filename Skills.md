@@ -1,4 +1,3 @@
-# Skills
 - [Endpoints](#endpoints)
 - [Definition](#definition)
 
