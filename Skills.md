@@ -4,7 +4,7 @@
 # Endpoints
 |Endpoint|Description|
 |:---|:---|
-|/skills]|Returns a collection of all skills.|
+|/skills|Returns a collection of all skills.|
 |/skills/{idOrSlug}|Returns a skill matching the specified ID or slug.|
 
 # Definition
