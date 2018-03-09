@@ -2,6 +2,7 @@
 
 # Definition
 |Field|Type|Description|
+|:---|:---|:---|
 |id|Integer|The skill rank's ID|
 |slug|String|A human readable unique identifier|
 |level|Integer|The numeric level of the skill rank (starting at 1)|
