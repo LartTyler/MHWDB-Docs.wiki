@@ -12,16 +12,18 @@ You can enhance your searches by using operators in your document, a list of whi
 # Operators
 An operator starts with a dollar sign, and allows you to perform more than just equality checks on data.
 
-- [$and](#and)
-- [$or](#or)
-- [$gt](#gt)
-- [$gte](#gte)
-- [$lt](#lt)
-- [$lte](#lte)
-- [$eq](#eq)
+|Name|Description|
+|:---|:---|
+[$and](#and)|Joins query clauses with a logical **AND**.|
+|[$or](#or)|Joins query clauses with a logical **OR**.|
+|[$gt](#gt)|Matches values that are greater than the specified value.|
+|[$gte](#gte)|Matches values that are greater than or equal to the specified value.|
+|[$lt](#lt)|Matches values that are less than the specified value.|
+|[$lte](#lte)|Matches values that are less than or equal to the specified value.|
+|[$eq](#eq)|Matches values that are equal to the specified value.|
 
 ## $and
-The `$and` operator takes an array of query documents, each of which will be joined by an "AND" clause.
+The `$and` joins query clauses with a logical **AND**.
 
 ```json
 {
@@ -36,7 +38,7 @@ The `$and` operator takes an array of query documents, each of which will be joi
 }
 ```
 
-The above document, applied to the `/armor` endpoint, would find only armor that has a `rank` equal to "high, and a defense attribute of 40.
+The above query, applied to the `/armor` endpoint, would find only armor that has a `rank` equal to "high, and a defense attribute of 40.
 
 By default, consecutive expressions are joined by an `$and` operator, so in most cases it's not necessary to use `$and` to join expressions. The above document could be shortened to the following, and would yield the same results.
 
@@ -48,7 +50,7 @@ By default, consecutive expressions are joined by an `$and` operator, so in most
 ```
 
 ## $or
-The `$or` operator functions exactly like the [`$and operator`](#and), except it joins expressions using "OR".
+The `$or` joins query clauses with a logical **OR**.
 
 ```json
 {
@@ -66,7 +68,7 @@ The `$or` operator functions exactly like the [`$and operator`](#and), except it
 The example above would return all armor that is high rank, or has a defense attribute of 40.
 
 ## $gt
-The `$gt` operator changes the field comparison to greater than.
+The `$gt` operator matches values that are greater than the specified value.
 
 ```json
 {
@@ -79,7 +81,7 @@ The `$gt` operator changes the field comparison to greater than.
 The example above would return any armor where `attributes.defense > 40`.
 
 ## $gte
-The `$gte` operator changes the field comparison to greater than or equal to.
+The `$gte` operator matches values that are greater than or equal to the specified value.
 
 ```json
 {
@@ -105,7 +107,7 @@ The `$lt` operator changes the field comparison to less than.
 The example above would return any armor where `attributes.defense < 40`.
 
 ## $lte
-The `$lte` operator changes the field comparison to less than or equal to.
+The `$lte` operator matches values that are less than or equal to the specified value.
 
 ```json
 {
@@ -118,7 +120,7 @@ The `$lte` operator changes the field comparison to less than or equal to.
 The example above would return any armor where `attributes.defense <= 40`.
 
 ## $eq
-The `$eq` operator is a simple field equality check.
+The `$eq` operator matches values that are equal to the specified value.
 
 ```json
 {
