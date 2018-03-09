@@ -1,0 +1,2 @@
+# Skill Ranks
+Coming soon.
