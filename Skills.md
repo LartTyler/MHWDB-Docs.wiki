@@ -1,5 +1,5 @@
 - [Endpoints](#endpoints)
-- [Definition](#definition)
+- [Fields](#fields)
 
 # Endpoints
 |Endpoint|Description|
@@ -7,7 +7,7 @@
 |/skills|Returns a collection of all skills.|
 |/skills/{idOrSlug}|Returns a skill matching the specified ID or slug.|
 
-# Definition
+# Fields
 |Field|Type|Description|
 |:---|:---|:---|
 |id|Integer|The skill's ID|
