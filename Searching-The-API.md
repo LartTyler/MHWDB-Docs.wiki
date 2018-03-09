@@ -29,7 +29,7 @@ An operator starts with a dollar sign, and allows you to perform more than just 
 |[$exists](#exists)|Matches values that match the given existence check.|
 
 ## $and
-_Syntax_: `{"$and": [{<expression1>}, {<expression2>}, ..., {<expressionN}]}`
+_Syntax_: `{"$and": [{expression1}, {expression2}, ..., {expressionN}]}`
 
 The `$and` joins query clauses with a logical **AND**.
 
@@ -58,6 +58,8 @@ By default, consecutive expressions are joined by an `$and` operator, so in most
 ```
 
 ## $or
+_Syntax_: `{"$or": [{expression1}, {expression2}, ..., {expressionN}]}`
+
 The `$or` joins query clauses with a logical **OR**.
 
 ```json
@@ -76,6 +78,8 @@ The `$or` joins query clauses with a logical **OR**.
 The example above would match any entity where `rank = "high" OR attributes.defense = 40`.
 
 ## $gt
+_Syntax_: `{"field": {"$gt": value}}`
+
 The `$gt` operator matches values that are greater than the specified value.
 
 ```json
@@ -89,6 +93,8 @@ The `$gt` operator matches values that are greater than the specified value.
 The example above would match any entity where `attributes.defense > 40`.
 
 ## $gte
+_Syntax_: `{"field": {"$gte": value}}`
+
 The `$gte` operator matches values that are greater than or equal to the specified value.
 
 ```json
@@ -102,6 +108,8 @@ The `$gte` operator matches values that are greater than or equal to the specifi
 The example above would match any entity where `attributes.defense >= 40`.
 
 ## $lt
+_Syntax_: `{"field": {"$lt": value}}`
+
 The `$lt` operator changes the field comparison to less than.
 
 ```json
@@ -115,6 +123,8 @@ The `$lt` operator changes the field comparison to less than.
 The example above would match any entity where `attributes.defense < 40`.
 
 ## $lte
+_Syntax_: `{"field": {"$lte": value}}`
+
 The `$lte` operator matches values that are less than or equal to the specified value.
 
 ```json
@@ -128,6 +138,8 @@ The `$lte` operator matches values that are less than or equal to the specified 
 The example above would match any entity where `attributes.defense <= 40`.
 
 ## $eq
+_Syntax_: `{"field": {"$eq": value}}` or `{"field": value}`
+
 The `$eq` operator matches values that are equal to the specified value.
 
 ```json
@@ -139,6 +151,8 @@ The `$eq` operator matches values that are equal to the specified value.
 The example above would match any entity where `attributes.defense = 40`.
 
 ## $neq
+_Syntax_: `{"field": {"$neq": value}}`
+
 The `$neq` operator is the negated form of [`$eq`](#eq), and matches values that are not equal to the specified value.
 
 ```json
@@ -150,6 +164,8 @@ The `$neq` operator is the negated form of [`$eq`](#eq), and matches values that
 The example above would match any entity where `attributes.defense != 40`.
 
 ## $in
+_Syntax_: `{"field": {"$in": [value1, value2, ..., valueN]}}`
+
 The `$in` operator matches values that are equal to any value in the specified array.
 
 ```json
@@ -166,6 +182,8 @@ The `$in` operator matches values that are equal to any value in the specified a
 The example above would match any entity where `rank IN ("high", "g")`.
 
 ## $nin
+_Syntax_: `{"field": {"$nin": [value1, value2, ..., valueN]}}`
+
 The `$nin` operator is the negated form of [`$in`](#in), and matches any values that are not equal to any value in the specified array.
 
 ```json
@@ -182,6 +200,8 @@ The `$nin` operator is the negated form of [`$in`](#in), and matches any values 
 The example above would match any entity where `rank NOT IN ("low", "high")`.
 
 ## $like
+_Syntax_: `{"field": {"$like": value}}`
+
 The `$like` operator matches any value that matches the specified comparison string.
 
 A comparison string may contain any character allowable in a normal string, but treats the following characters as metacharacters.
@@ -204,6 +224,8 @@ To use either character as their literal character and not a metacharacter, simp
 The example above would match any entity where the name field begins with the string "Nergal" (`name LIKE "Nergal%"`).
 
 ## $nlike
+_Syntax_: `{"field": {"$nlike": value}}`
+
 The `$nlike` operator is the negated form of [`$like`](#like), and matches any value that does not match the specified comparison string. Please see the documentation for [`$like`](#like) for an explanation of comparison strings.
 
 ```json
@@ -217,6 +239,8 @@ The `$nlike` operator is the negated form of [`$like`](#like), and matches any v
 The example above would match any entity where the name field does not begin with "Nergal" (`name NOT LIKE "Nergal%"`).
 
 ## $exists
+_Syntax_: `{"field": {"$exists": boolean}}`
+
 The `$exists` operator matches subfield existence. When the value of `$exists` is `true`, it will match any entity that has the specified field. When it is false, it will match any entity that does _not_ have the specified field.
 
 ```json
