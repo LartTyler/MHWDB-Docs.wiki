@@ -16,12 +16,12 @@ An attributes object is a collection of key-value pairs describing attributes in
 |:---|:---|:---|
 |health|Integer|None|
 |stamina|Integer|None|
-|slotsRank1|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / Weapons Only|
-|slotsRank2|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / Weapons Only|
-|slotsRank3|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / Weapons Only|
+|slotsRank1|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|slotsRank2|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|slotsRank3|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) / [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |requiredGender|String|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 |sharpnessBonus|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
-|damage|Integer|Weapons / [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
+|damage|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) / [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
 |damageFire|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
 |damageWater|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
 |damageIce|Integer|[Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills) Only|
