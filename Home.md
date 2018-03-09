@@ -9,6 +9,6 @@ The base domain for the API is <http://mhw-db.com>.
 |Endpoint|Description|Further Reading|
 |:---|:---|:---|
 |/skills|Returns a collection of all skills and their ranks|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)|
-|/charms|Returns a collection of all charms|Coming soon|
+|/charms|Returns a collection of all charms|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)|
 |/weapons|Returns a collection of all weapons|Coming soon|
 |/armor|Returns a collection of all armor|Coming soon|
