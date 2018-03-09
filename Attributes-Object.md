@@ -46,3 +46,9 @@ An attributes object is a collection of key-value pairs describing attributes in
 |ammoCapacities|See [Ammo Capacities](#ammo-capacities)|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |deviation|Enum&lt;[Deviation](#deviations)&gt;|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |specialAmmo|Enum&lt;[SpecialAmmoType](#special-ammo-types)&gt;|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|defense|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
+|resistFire|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
+|resistWater|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
+|resistIce|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
+|resistThunder|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
+|resistDragon|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
