@@ -7,6 +7,6 @@
     - [Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)
     - [Charms](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)
     - [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)
-    - [Skill Ranks](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)
+        - [Skill Ranks](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)
     - [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons)
 - [API Terminology](https://github.com/LartTyler/MHWDB-Docs/wiki/Terminology)
