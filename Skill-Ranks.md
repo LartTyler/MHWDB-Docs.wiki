@@ -1,6 +1,6 @@
-- [Definition](#definition)
+- [Fields](#fields)
 
-# Definition
+# Fields
 |Field|Type|Description|
 |:---|:---|:---|
 |id|Integer|The skill rank's ID|
