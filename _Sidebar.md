@@ -1,2 +1,2 @@
 - [Available Endpoints](https://github.com/LartTyler/MHWDB-Docs/wiki#available-endpoints)
-- [Searching the API](https://github.com/LartTyler/MHWDB-Docs/blob/master/Searching.md)
+- [Searching the API](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API)
