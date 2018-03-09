@@ -53,6 +53,7 @@ An attributes object is a collection of key-value pairs describing attributes in
 |resistThunder|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 |resistDragon|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 
+---
 
 ## Ammo Capacities
 Ammo capacities are an object whose key is the ammo type, and value is an array of capacities at certain levels. Possible ammo types are:
