@@ -53,66 +53,6 @@ An attributes object is a collection of key-value pairs describing attributes in
 |resistThunder|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 |resistDragon|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 
-## Damage Types
-A damage type is one of the following values:
-
-- blunt
-- piercing
-- slashing
-
-## Element Types
-An element type is one of the following values:
-
-- Fire
-- Water
-- Ice
-- Thunder
-- Dragon
-- Poison
-- Paralysis
-- Sleep
-- Blast
-
-## Boost Types
-A boost type is one of the following values:
-
-- Sever Boost
-- Speed Boost
-- Element Boost
-- Health Boost
-- Stamina Boost
-- Blunt Boost
-
-## Shelling Types
-A shelling type is one of the following values, followed by a level indicator in the form "Lv#" (i.e. "Lv1").
-
-- Normal
-- Long
-- Wide
-
-## Phial Types
-A phial type is one of the following values:
-
-- Impact Phial
-- Element Phial 
-- Power Phial
-
-It may also be one of the following values, suffixed by a number (i.e. "Dragon Phial 300").
-
-- Dragon Phial
-- Exhaust Phial
-- Para Phial
-- Poison Phial
-
-## Coating Types
-A coating type is one of the following values:
-
-- Close Range
-- Paralysis
-- Poison
-- Sleep
-- Blast
-- Power
 
 ## Ammo Capacities
 Ammo capacities are an object whose key is the ammo type, and value is an array of capacities at certain levels. Possible ammo types are:
@@ -137,6 +77,33 @@ Ammo capacities are an object whose key is the ammo type, and value is an array 
 - armor
 - tranq
 
+## Boost Types
+A boost type is one of the following values:
+
+- Sever Boost
+- Speed Boost
+- Element Boost
+- Health Boost
+- Stamina Boost
+- Blunt Boost
+
+## Coating Types
+A coating type is one of the following values:
+
+- Close Range
+- Paralysis
+- Poison
+- Sleep
+- Blast
+- Power
+
+## Damage Types
+A damage type is one of the following values:
+
+- blunt
+- piercing
+- slashing
+
 ## Deviations
 A deviation may be one of the following values:
 
@@ -144,6 +111,40 @@ A deviation may be one of the following values:
 - Low
 - Average
 - High
+
+## Element Types
+An element type is one of the following values:
+
+- Fire
+- Water
+- Ice
+- Thunder
+- Dragon
+- Poison
+- Paralysis
+- Sleep
+- Blast
+
+## Phial Types
+A phial type is one of the following values:
+
+- Impact Phial
+- Element Phial 
+- Power Phial
+
+It may also be one of the following values, suffixed by a number (i.e. "Dragon Phial 300").
+
+- Dragon Phial
+- Exhaust Phial
+- Para Phial
+- Poison Phial
+
+## Shelling Types
+A shelling type is one of the following values, followed by a level indicator in the form "Lv#" (i.e. "Lv1").
+
+- Normal
+- Long
+- Wide
 
 ## Special Ammo Types
 A special ammo type may be one of the following values:
