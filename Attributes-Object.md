@@ -3,7 +3,6 @@ An attributes object is a collection of key-value pairs describing attributes in
 # Example
 ```json
 {
-  ...,
   "attributes": {
     "defense": 40,
     "resistFire": 10,
