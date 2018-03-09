@@ -138,7 +138,7 @@ The `$lte` operator matches values that are less than or equal to the specified 
 The example above would match any entity where `attributes.defense <= 40`.
 
 ## $eq
-_Syntax_: `{"field": {"$eq": value}}` or `{"field": value}`
+_Syntax_: `{"field": {"$eq": value}}` _or_ `{"field": value}`
 
 The `$eq` operator matches values that are equal to the specified value.
 
