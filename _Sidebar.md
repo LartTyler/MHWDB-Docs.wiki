@@ -4,6 +4,7 @@
     - [Query Documents](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#query-document)
     - [Operators](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#operators)
 - Objects
+    - [Charms](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)
     - [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)
     - [Skill Ranks](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)
 - [API Terminology](https://github.com/LartTyler/MHWDB-Docs/wiki/Terminology)
