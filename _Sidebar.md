@@ -2,6 +2,6 @@
 - [Searching the API](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API)
     - [Query Documents](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#query-document)
     - [Operators](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#operators)
-- Endpoints
+- Objects
     - [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)
 - [API Terminology](https://github.com/LartTyler/MHWDB-Docs/wiki/Terminology)
