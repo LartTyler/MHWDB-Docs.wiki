@@ -52,3 +52,47 @@ An attributes object is a collection of key-value pairs describing attributes in
 |resistIce|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 |resistThunder|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
 |resistDragon|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
+
+## Damage Types
+A damage type is one of the following values:
+
+- blunt
+- piercing
+- slashing
+
+## Element Types
+An element type is one of the following values:
+
+- fire
+- water
+- ice
+- thunder
+- dragon
+- poison
+- paralysis
+- sleep
+- blast
+
+## Boost Types
+A boost type is one of the following values:
+
+- Sever Boost
+- Speed Boost
+- Element Boost
+- Health Boost
+- Stamina Boost
+- Blunt Boost
+
+## Shelling Types
+A shelling type is one of the following values:
+
+- Normal Lv1
+- Normal Lv2
+- Normal Lv3
+- Normal Lv4
+- Long Lv1
+- Long Lv2
+- Long Lv3
+- Long Lv4
+- Wide Lv1
+- Wide Lv2
