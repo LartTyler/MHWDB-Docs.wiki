@@ -56,7 +56,7 @@ An attributes object is a collection of key-value pairs describing attributes in
 ---
 
 ## Ammo Capacities
-Ammo capacities are an object whose key is the ammo type, and value is an array of capacities at certain levels. Possible ammo types are:
+Ammo capacities are an object whose key is the ammo type, and value is an array of capacities for each level of the ammo. Possible ammo types are:
 
 - normal
 - pierce
