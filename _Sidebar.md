@@ -1,4 +1,4 @@
-- [Available Endpoints](https://github.com/LartTyler/MHWDB-Docs/wiki#available-endpoints)
+- [Home](https://github.com/LartTyler/MHWDB-Docs/wiki)
 - [Searching the API](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API)
     - [Query Documents](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#query-document)
     - [Operators](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#operators)
