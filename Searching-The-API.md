@@ -1,4 +1,3 @@
-# Searching
 Any endpoint can be searched by passing a `q` parameter in the URL, i.e. `/skills?q=...`. The value of `q` should be a MongoDB-style [query document](https://docs.mongodb.com/manual/tutorial/query-documents/). For those that are not familiar with Mongo query documents, a short explanation can be found below.
 
 # Query Document
