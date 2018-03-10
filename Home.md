@@ -4,7 +4,7 @@ This API is currently in development. As such, some information may be incomplet
 I'm not currently planning on rate limiting or otherwise restricting access to the API, so please use it respectfully. This is a hobby project that I'm maintaining out of my own pocket, and I'd like to keep it as open as possible.
 
 ## Available Endpoints
-The base domain for the API is <http://mhw-db.com>.
+The base domain for the API is <https://mhw-db.com>. Both HTTP and HTTPS connections are supported.
 
 |Endpoint|Description|Further Reading|
 |:---|:---|:---|
