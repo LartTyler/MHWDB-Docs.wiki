@@ -2,6 +2,7 @@
     - [Available Endpoints](https://github.com/LartTyler/MHWDB-Docs/wiki#available-endpoints)
 - [Searching the API](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API)
     - [Query Documents](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#query-document)
+        - [Related Objects](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#related-objects)
     - [Operators](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#operators)
 - Objects
     - [Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)
