@@ -6,6 +6,7 @@
 - Objects
     - [Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)
     - [Charms](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)
+    - [Decorations](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations)
     - [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)
         - [Skill Ranks](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)
     - [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons)
