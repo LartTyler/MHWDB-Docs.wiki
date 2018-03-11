@@ -20,3 +20,6 @@ I'll be pushing out updates as frequently as I can, with the goal of getting as 
 ### Planned Features
 - Weapon Upgrade Trees
 - Equipment Material Costs
+
+## Reporting Bugs / Mistakes
+Please use the [issue tracker](https://github.com/LartTyler/MHWDB-Docs/issues) on this repository to report any issues, or to request any new features.
