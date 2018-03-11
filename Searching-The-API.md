@@ -4,9 +4,19 @@ Any endpoint can be searched by passing a `q` parameter in the URL, i.e. `/skill
 A "query document" is simply a JSON object that defines fields and values to search by. For example, a request to
 `https://mhw-db.com/skills?q={"name":"Poison%20Resistance"}` would return a collection containing all skills whose name matched the string "Poison Resistance" exactly.
 
+You can enhance your searches by using operators in your document, a list of which [can be found here](#operators). For example, a request to `https://mhw-db.com/armor?q={"attributes.defense":{"$gt":50}}` would return any armor with a defense that is greater than 50.
+
 You can also search fields that are related or nested in an object. A request to `https://mhw-db.com/skills?q={"ranks.level":3}` would return a collection containing all skills that have a rank of 3. A request to `https://mhw-db.com/armor?q={"attributes.defense":40}` would return all armor that has exactly 40 defense.
 
-You can enhance your searches by using operators in your document, a list of which [can be found here](#operators). For example, a request to `https://mhw-db.com/armor?q={"attributes.defense":{"$gt":50}}` would return any armor with a defense that is greater than 50.
+Any field in the API that is an ID of another object or a collection of API objects (for example, the `skill` field on [Decorations](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations) or the `skills` field on [Charms](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)) can be searched as if it were an object. For example, in order to find any decorations whose skill modifies your ice elemental damage, you could use the following query document on the `/decorations` endpoint.
+
+```json
+{
+  "skill.ranks.modifiers.damageIce": {
+    "$exists": true
+  }
+}
+```
 
 # Operators
 An operator starts with a dollar sign, and allows you to perform more than just equality checks on data.
