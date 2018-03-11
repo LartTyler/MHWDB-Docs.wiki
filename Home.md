@@ -13,3 +13,10 @@ The base domain for the API is <https://mhw-db.com>. Both HTTP and HTTPS connect
 |**NEW!** /decorations|Returns a collection of all decorations|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations)|
 |/skills|Returns a collection of all skills and their ranks|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)|
 |/weapons|Returns a collection of all weapons|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons)|
+
+## Updates
+I'll be pushing out updates as frequently as I can, with the goal of getting as much information into the API as possible. Whenever I make a change, I'll be posting a new release on this repository's [releases page](https://github.com/LartTyler/MHWDB-Docs/releases).
+
+### Planned Features
+- Weapon Upgrade Trees
+- Equipment Material Costs
