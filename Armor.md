@@ -43,7 +43,7 @@ curl -G https://mhw-db.com/armor
 ```
 
 Output:
-```json
+```
 [
   {
     "name": "Leather Headgear",
@@ -68,6 +68,6 @@ Output:
       "resistFire": 2
     }
   },
-  // ...
+  ...
 ]
 ```
