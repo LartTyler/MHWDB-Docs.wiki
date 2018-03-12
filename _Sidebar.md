@@ -6,6 +6,7 @@
     - [Operators](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#operators)
 - Objects
     - [Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)
+        - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#examples)
     - [Charms](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)
     - [Decorations](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations)
     - [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)
