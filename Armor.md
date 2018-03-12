@@ -3,6 +3,11 @@
     - [Armor Types](#armor-type)
     - [Armor Ranks](#armor-rank)
 - [Examples](#examples)
+    - [Retrieve all armor pieces](#retrieve-all-armor-pieces)
+    - [Retrieve one armor piece by it's ID or slug](#retrieve-one-armor-piece-by-its-id-or-slug)
+    - [Retrieve all high rank armor pieces](#retrieve-all-high-rank-armor-pieces)
+    - [Retrieve all armor pieces with a base defense of 50 or more](#retrieve-all-armor-pieces-with-a-base-defense-of-50-or-more)
+    - [Retrieve all armor with the "Master Mounter" skill](#retrieve-all-armor-pieces-with-the-master-mounter-skill)
 
 # Endpoints
 |Endpoint|Description|
@@ -37,7 +42,7 @@ An armor rank is one of the following values:
 - high
 
 # Examples
-**Retrieve all armor pieces:**
+### Retrieve all armor pieces:
 ```sh
 curl -G https://mhw-db.com/armor
 ```
@@ -72,7 +77,7 @@ Output:
 ]
 ```
 
-**Retrieve one armor piece by it's ID or slug:**
+### Retrieve one armor piece by it's ID or slug:
 ```sh
 curl -G https://mhw-db.com/armor/1
 curl -G https://mhw-db.com/armor/leather-headgear
@@ -105,7 +110,7 @@ Output:
 }
 ```
 
-**Retrieve all high rank armor pieces:**
+### Retrieve all high rank armor pieces:
 ```sh
 curl -G https://mhw-db.com/armor --data-urlencode 'q={"rank": "high"}'
 ```
@@ -140,7 +145,7 @@ Output:
 ]
 ```
 
-**Retrieve all armor pieces with a base defense of 50 or more:**
+### Retrieve all armor pieces with a base defense of 50 or more:
 ```sh
 curl -G https://mhw-db.com/armor --data-urlencode 'q={"attributes.defense": {"$gte": 50}}'
 ```
@@ -185,12 +190,14 @@ Output:
   },
   ...
 ]
+```
 
-**Retrieve all armor pieces with the "Master Mounter" skill:**
+### Retrieve all armor pieces with the "Master Mounter" skill
 ```sh
 curl -G https://mhw-db.com/armor --data-urlencode 'q={"skills.skill.name": "Master Mounter"}'
 ```
 
+Output
 ```
 [
   {
