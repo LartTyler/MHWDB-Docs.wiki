@@ -71,3 +71,153 @@ Output:
   ...
 ]
 ```
+
+**Retrieve one armor piece by it's ID or slug:**
+```sh
+curl -G https://mhw-db.com/armor/1
+curl -G https://mhw-db.com/armor/leather-headgear
+```
+
+Output:
+```json
+{
+  "name": "Leather Headgear",
+  "type": "head",
+  "skills": [
+    {
+      "skill": 67,
+      "level": 1,
+      "description": "Extends the time until your stamina cap decreases by 30%.",
+      "modifiers": [
+        
+      ],
+      "id": 207,
+      "slug": "hunger-resistance-rank-1"
+    }
+  ],
+  "rank": "low",
+  "id": 1,
+  "slug": "leather-headgear",
+  "attributes": {
+    "defense": 2,
+    "resistFire": 2
+  }
+}
+```
+
+**Retrieve all high rank armor pieces:**
+```sh
+curl -G https://mhw-db.com/armor --data-urlencode 'q={"rank": "high"}'
+```
+
+Output:
+```
+[
+  {
+    "name": "Leather Headgear Alpha",
+    "type": "head",
+    "skills": [
+      {
+        "skill": 67,
+        "level": 2,
+        "description": "Extends the time until your stamina cap decreases by 60%.",
+        "modifiers": [
+          
+        ],
+        "id": 208,
+        "slug": "hunger-resistance-rank-2"
+      }
+    ],
+    "rank": "high",
+    "id": 154,
+    "slug": "leather-headgear-alpha",
+    "attributes": {
+      "defense": 32,
+      "resistFire": 2
+    }
+  },
+  ...
+]
+```
+
+**Retrieve all armor pieces with a base defense of 50 or more:**
+```sh
+curl -G https://mhw-db.com/armor --data-urlencode 'q={"attributes.defense": {"$gte": 50}}'
+```
+
+Output:
+```
+[
+  {
+    "name": "Rath Heart Helm Alpha",
+    "type": "head",
+    "skills": [
+      {
+        "skill": 31,
+        "level": 1,
+        "description": "Poison buildup +5% Bonus: +10",
+        "modifiers": [
+          
+        ],
+        "id": 105,
+        "slug": "poison-attack-rank-1"
+      },
+      {
+        "skill": 69,
+        "level": 1,
+        "description": "Slightly extends evasion distance.",
+        "modifiers": [
+          
+        ],
+        "id": 215,
+        "slug": "evade-extender-rank-1"
+      }
+    ],
+    "rank": "high",
+    "id": 361,
+    "slug": "rath-heart-helm-alpha",
+    "attributes": {
+      "defense": 52,
+      "resistFire": 3,
+      "resistThunder": -3,
+      "resistDragon": -4
+    }
+  },
+  ...
+]
+
+**Retrieve all armor pieces with the "Master Mounter" skill:**
+```sh
+curl -G https://mhw-db.com/armor --data-urlencode 'q={"skills.skill.name": "Master Mounter"}'
+```
+
+```
+[
+  {
+    "name": "Lumu Mail",
+    "type": "chest",
+    "skills": [
+      {
+        "skill": 49,
+        "level": 1,
+        "description": "Makes it easier to mount monsters and down mounted monsters.",
+        "modifiers": [
+          
+        ],
+        "id": 159,
+        "slug": "master-mounter-rank-1"
+      }
+    ],
+    "rank": "low",
+    "id": 100,
+    "slug": "lumu-mail",
+    "attributes": {
+      "defense": 20,
+      "resistFire": -3,
+      "resistWater": 2,
+      "resistIce": 1
+    }
+  },
+  ...
+]
+```
