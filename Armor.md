@@ -1,5 +1,8 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
+    - [Armor Types](#armor-type)
+    - [Armor Ranks](#armor-rank)
+- [Examples](#examples)
 
 # Endpoints
 |Endpoint|Description|
@@ -32,3 +35,39 @@ An armor rank is one of the following values:
 
 - low
 - high
+
+# Examples
+**Retrieve all armor pieces:**
+```sh
+curl -G https://mhw-db.com/armor
+```
+
+Output:
+```json
+[
+  {
+    "name": "Leather Headgear",
+    "type": "head",
+    "skills": [
+      {
+        "skill": 67,
+        "level": 1,
+        "description": "Extends the time until your stamina cap decreases by 30%.",
+        "modifiers": [
+          
+        ],
+        "id": 207,
+        "slug": "hunger-resistance-rank-1"
+      }
+    ],
+    "rank": "low",
+    "id": 1,
+    "slug": "leather-headgear",
+    "attributes": {
+      "defense": 2,
+      "resistFire": 2
+    }
+  },
+  ...
+]
+```
