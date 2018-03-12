@@ -140,7 +140,8 @@ Output:
 
 ### Retrieve all high rank armor pieces:
 ```sh
-curl -G https://mhw-db.com/armor --data-urlencode 'q={"rank": "high"}'
+curl -G https://mhw-db.com/armor \
+  --data-urlencode 'q={"rank": "high"}'
 ```
 
 Output:
@@ -175,7 +176,8 @@ Output:
 
 ### Retrieve all armor pieces with a base defense of 50 or more:
 ```sh
-curl -G https://mhw-db.com/armor --data-urlencode 'q={"attributes.defense": {"$gte": 50}}'
+curl -G https://mhw-db.com/armor \
+  --data-urlencode 'q={"attributes.defense": {"$gte": 50}}'
 ```
 
 Output:
@@ -222,7 +224,8 @@ Output:
 
 ### Retrieve all armor pieces with the "Master Mounter" skill
 ```sh
-curl -G https://mhw-db.com/armor --data-urlencode 'q={"skills.skill.name": "Master Mounter"}'
+curl -G https://mhw-db.com/armor \
+  --data-urlencode 'q={"skills.skill.name": "Master Mounter"}'
 ```
 
 Output
