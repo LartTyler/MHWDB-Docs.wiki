@@ -26,6 +26,34 @@
 |attributes|[Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing how the armor affects player attributes|
 |skills|Collection&lt;[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)&gt;|A collection of skills that the armor provides|
 
+A sample Armor object looks like this.
+
+```json
+{
+  "name": "Leather Headgear",
+  "type": "head",
+  "skills": [
+    {
+      "skill": 67,
+      "level": 1,
+      "description": "Extends the time until your stamina cap decreases by 30%.",
+      "modifiers": [
+        
+      ],
+      "id": 207,
+      "slug": "hunger-resistance-rank-1"
+    }
+  ],
+  "rank": "low",
+  "id": 1,
+  "slug": "leather-headgear",
+  "attributes": {
+    "defense": 2,
+    "resistFire": 2
+  }
+}
+```
+
 ## Armor Type
 An armor type is one of the following values:
 
