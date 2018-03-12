@@ -2,7 +2,7 @@
 - [Fields](#fields)
 - [Examples](#examples)
     - [Retrieve all charms](#retrieve-all-charms)
-    - [Retrieve charm by ID or slug](#retrieve-slug-by-id-or-slug)
+    - [Retrieve charm by ID or slug](#retrieve-charm-by-id-or-slug)
     - [Retrieve charms that augment attack](#retrieve-charms-that-augment-attack)
 
 # Endpoints
