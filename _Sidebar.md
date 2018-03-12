@@ -4,10 +4,11 @@
     - [Query Documents](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#query-document)
         - [Related Objects](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#related-objects)
     - [Operators](https://github.com/LartTyler/MHWDB-Docs/wiki/Searching-The-API#operators)
-- Objects
+- API Objects and Endpoints
     - [Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)
         - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#examples)
     - [Charms](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)
+        - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms#examples)
     - [Decorations](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations)
     - [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)
         - [Skill Ranks](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)
