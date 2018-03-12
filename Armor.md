@@ -68,6 +68,6 @@ Output:
       "resistFire": 2
     }
   },
-  ...
+  // ...
 ]
 ```
