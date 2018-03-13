@@ -1,6 +1,13 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
     - [Weapon Types](#weapon-types)
+- [Examples](#examples)
+    - [Retrieve all weapons](#retrieve-all-weapons)
+    - [Retrieve weapon by ID or slug](#retrieve-weapon-by-id-or-slug)
+    - [Retrieve weapon by type](#retrieve-weapon-by-type)
+    - [Retrieve weapons by minimum attack value](#retrieve-weapons-by-minimum-attack-value)
+    - [Retrieve all fire element weapons](#retrieve-all-fire-element-weapons)
+    - [Retrieve weapons with white sharpness](#retrieve-weapons-with-white-sharpness)
 
 # Endpoints
 |Endpoint|Description|
@@ -17,6 +24,9 @@
 |type|Enum&lt;[WeaponType](#weapon-types)&gt;|The type of the weapon|
 |rarity|Integer|The weapon's rarity level|
 |attributes|[Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
+
+## Sharpness Information
+There are several attributes on weapons that are prefixed by "sharpness", followed by a color; one of red, orange, yellow, green, blue or white, in order of ascending sharpness. Each number can be between 0 and 100, and in total, they will never exceed 100.
 
 ## Weapon Types
 A weapon type is one of the following values:
@@ -35,3 +45,167 @@ A weapon type is one of the following values:
 - light-bowgun
 - heavy-bowgun
 - bow
+
+# Examples
+### Retrieve all weapons
+```sh
+curl -G https://mhw-db.com/weapons
+```
+
+```
+[
+  {
+    "name": "Buster Sword 1",
+    "type": "great-sword",
+    "rarity": 1,
+    "id": 1,
+    "slug": "buster-sword-1",
+    "attributes": {
+      "attack": 384,
+      "sharpnessRed": 25,
+      "sharpnessOrange": 12,
+      "sharpnessYellow": 13
+    }
+  },
+  ...
+]
+```
+
+### Retrieve weapon by ID or slug
+```sh
+curl -G https://mhw-db.com/weapons/1
+curl -G https://mhw-db.com/weapons/buster-sword-1
+```
+
+Output:
+```json
+{
+  "name": "Buster Sword 1",
+  "type": "great-sword",
+  "rarity": 1,
+  "id": 1,
+  "slug": "buster-sword-1",
+  "attributes": {
+    "attack": 384,
+    "sharpnessRed": 25,
+    "sharpnessOrange": 12,
+    "sharpnessYellow": 13
+  }
+}
+```
+
+### Retrieve weapon by type
+```sh
+curl -G https://mhw-db.com/weapons --data-urlencode 'q={"type": "insect-glaive"}'
+```
+
+Output:
+```
+[
+  {
+    "name": "Iron Blade 1",
+    "type": "insect-glaive",
+    "rarity": 1,
+    "id": 831,
+    "slug": "iron-blade-1",
+    "attributes": {
+      "attack": 248,
+      "boostType": "Sever Boost",
+      "sharpnessRed": 22,
+      "sharpnessOrange": 13,
+      "sharpnessYellow": 15
+    }
+  },
+  ...
+]
+```
+
+### Retrieve weapons by minimum attack value
+```sh
+curl -G https://mhw-db.com/weapons --data-urlencode 'q={"attributes.attack": {"$gte": 500}}'
+```
+
+Output:
+```
+[
+  {
+    "name": "Buster Blade 1",
+    "type": "great-sword",
+    "rarity": 3,
+    "id": 4,
+    "slug": "buster-blade-1",
+    "attributes": {
+      "attack": 576,
+      "sharpnessRed": 17,
+      "sharpnessOrange": 13,
+      "sharpnessYellow": 20,
+      "sharpnessGreen": 12
+    }
+  },
+  ...
+]
+```
+
+### Retrieve all fire element weapons
+```sh
+curl -G https://mhw-db.com/weapons --data-urlencode 'q={"attributes.elementType": "fire"}'
+```
+
+Output:
+```
+[
+  {
+    "name": "Lava Blaze 1",
+    "type": "great-sword",
+    "rarity": 6,
+    "id": 31,
+    "slug": "lava-blaze-1",
+    "attributes": {
+      "attack": 768,
+      "elementType": "Fire",
+      "elementDamage": 270,
+      "elementHidden": false,
+      "sharpnessRed": 25,
+      "sharpnessOrange": 12,
+      "sharpnessYellow": 13,
+      "sharpnessGreen": 20,
+      "sharpnessBlue": 5,
+      "slotsRank2": 1,
+      "slotsRank1": 1
+    }
+  },
+  ...
+]
+```
+
+### Retrieve weapons with white sharpness
+```sh
+curl -G https://mhw-db.com/weapons --data-urlencode 'q={"attributes.sharpnessWhite": {"$exists": true}}'
+```
+
+Output:
+```
+[
+  {
+    "name": "Xeno Maliq",
+    "type": "great-sword",
+    "rarity": 8,
+    "id": 86,
+    "slug": "xeno-maliq",
+    "attributes": {
+      "attack": 816,
+      "elementType": "Dragon",
+      "elementDamage": 210,
+      "elementHidden": false,
+      "sharpnessRed": 32,
+      "sharpnessOrange": 8,
+      "sharpnessYellow": 15,
+      "sharpnessGreen": 20,
+      "sharpnessBlue": 10,
+      "sharpnessWhite": 2,
+      "slotsRank3": 2
+    }
+  },
+  ...
+]
+```
