@@ -15,7 +15,7 @@ The base domain for the API is <https://mhw-db.com>. Both HTTP and HTTPS connect
 |/weapons|Returns a collection of all weapons|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons)|
 
 ## Updates
-I'll be pushing out updates as frequently as I can, with the goal of getting as much information into the API as possible. Whenever I make a change, I'll be posting a new release on this repository's [releases page](https://github.com/LartTyler/MHWDB-Docs/releases).
+I'll be pushing out updates as frequently as I can, with the goal of getting as much information into the API as possible. Whenever I make a change, I'll be posting a new release on this repository's [releases page](https://github.com/LartTyler/MHWDB-Docs/releases). In the future, I'll also be posting updates [to my Twitter account](https://twitter.com/LordCodemonkey), in order to make upcoming changes a bit more visible for people who might not be constantly watching for updates on GitHub.
 
 ### Planned Features
 - Weapon Upgrade Trees
