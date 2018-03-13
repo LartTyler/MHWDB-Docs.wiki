@@ -15,4 +15,5 @@
         - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills#examples)
         - [Skill Ranks](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)
     - [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons)
+        - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons#examples)
 - [API Terminology](https://github.com/LartTyler/MHWDB-Docs/wiki/Terminology)
