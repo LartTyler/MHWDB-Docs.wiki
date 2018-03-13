@@ -1,5 +1,6 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
+    - [Weapon Types](#weapon-types)
 
 # Endpoints
 |Endpoint|Description|
