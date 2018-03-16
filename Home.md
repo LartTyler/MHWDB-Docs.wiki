@@ -19,6 +19,7 @@ I'll be pushing out updates as frequently as I can, with the goal of getting as 
 
 ### Planned Features
 - Weapon Upgrade Trees
+    - This is partially implemented, in the `crafting` field of both `/weapons` endpoints. There will be a more complete method of pulling full upgrade trees coming in the near future.
 - Equipment Material Costs
 - Monster Info (drops, stats, etc.)
 
