@@ -268,6 +268,7 @@ Output:
 curl -G https://mhw-db.com/weapons --data-urlencode 'q={"crafting.craftable": true}'
 ```
 
+Output:
 ```
 [
   {
