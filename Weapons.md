@@ -26,7 +26,7 @@
 |type|Enum&lt;[WeaponType](#weapon-types)&gt;|The type of the weapon|
 |rarity|Integer|The weapon's rarity level|
 |attributes|See [Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
-|crafting|See [Craftin](#crafting)|An object containing crafting information for this weapon|
+|crafting|See [Crafting](#crafting)|An object containing crafting information for this weapon|
 
 ## Crafting
 |Field|Type|Description|
