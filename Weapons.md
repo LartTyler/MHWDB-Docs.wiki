@@ -1,5 +1,7 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
+    - [Crafting](#crafting)
+    - [Sharpness Information](#sharpness-information)
     - [Weapon Types](#weapon-types)
 - [Examples](#examples)
     - [Retrieve all weapons](#retrieve-all-weapons)
