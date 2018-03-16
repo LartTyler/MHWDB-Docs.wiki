@@ -10,6 +10,7 @@
     - [Retrieve weapons by minimum attack value](#retrieve-weapons-by-minimum-attack-value)
     - [Retrieve all fire element weapons](#retrieve-all-fire-element-weapons)
     - [Retrieve weapons with white sharpness](#retrieve-weapons-with-white-sharpness)
+    - [Retrieve weapons that are craftable](#retrieve-weapons-that-are-craftable)
 
 # Endpoints
 |Endpoint|Description|
@@ -65,16 +66,23 @@ curl -G https://mhw-db.com/weapons
 ```
 [
   {
+    "id": 1,
+    "slug": "buster-sword-1",
     "name": "Buster Sword 1",
     "type": "great-sword",
     "rarity": 1,
-    "id": 1,
-    "slug": "buster-sword-1",
     "attributes": {
       "attack": 384,
       "sharpnessRed": 25,
       "sharpnessOrange": 12,
       "sharpnessYellow": 13
+    },
+    "crafting": {
+      "craftable": true,
+      "previous": null,
+      "branches": [
+        2
+      ]
     }
   },
   ...
@@ -90,16 +98,23 @@ curl -G https://mhw-db.com/weapons/buster-sword-1
 Output:
 ```json
 {
+  "id": 1,
+  "slug": "buster-sword-1",
   "name": "Buster Sword 1",
   "type": "great-sword",
   "rarity": 1,
-  "id": 1,
-  "slug": "buster-sword-1",
   "attributes": {
     "attack": 384,
     "sharpnessRed": 25,
     "sharpnessOrange": 12,
     "sharpnessYellow": 13
+  },
+  "crafting": {
+    "craftable": true,
+    "previous": null,
+    "branches": [
+      2
+    ]
   }
 }
 ```
@@ -113,17 +128,24 @@ Output:
 ```
 [
   {
+    "id": 831,
+    "slug": "iron-blade-1",
     "name": "Iron Blade 1",
     "type": "insect-glaive",
     "rarity": 1,
-    "id": 831,
-    "slug": "iron-blade-1",
     "attributes": {
       "attack": 248,
       "boostType": "Sever Boost",
       "sharpnessRed": 22,
       "sharpnessOrange": 13,
       "sharpnessYellow": 15
+    },
+    "crafting": {
+      "craftable": true,
+      "previous": null,
+      "branches": [
+        832
+      ]
     }
   },
   ...
@@ -139,17 +161,24 @@ Output:
 ```
 [
   {
+    "id": 4,
+    "slug": "buster-blade-1",
     "name": "Buster Blade 1",
     "type": "great-sword",
     "rarity": 3,
-    "id": 4,
-    "slug": "buster-blade-1",
     "attributes": {
       "attack": 576,
       "sharpnessRed": 17,
       "sharpnessOrange": 13,
       "sharpnessYellow": 20,
       "sharpnessGreen": 12
+    },
+    "crafting": {
+      "craftable": false,
+      "previous": 3,
+      "branches": [
+        5
+      ]
     }
   },
   ...
@@ -165,11 +194,11 @@ Output:
 ```
 [
   {
+    "id": 31,
+    "slug": "lava-blaze-1",
     "name": "Lava Blaze 1",
     "type": "great-sword",
     "rarity": 6,
-    "id": 31,
-    "slug": "lava-blaze-1",
     "attributes": {
       "attack": 768,
       "elementType": "Fire",
@@ -182,6 +211,13 @@ Output:
       "sharpnessBlue": 5,
       "slotsRank2": 1,
       "slotsRank1": 1
+    },
+    "crafting": {
+      "craftable": false,
+      "previous": 28,
+      "branches": [
+        32
+      ]
     }
   },
   ...
@@ -197,11 +233,11 @@ Output:
 ```
 [
   {
+    "id": 86,
+    "slug": "xeno-maliq",
     "name": "Xeno Maliq",
     "type": "great-sword",
     "rarity": 8,
-    "id": 86,
-    "slug": "xeno-maliq",
     "attributes": {
       "attack": 816,
       "elementType": "Dragon",
@@ -214,6 +250,44 @@ Output:
       "sharpnessBlue": 10,
       "sharpnessWhite": 2,
       "slotsRank3": 2
+    },
+    "crafting": {
+      "craftable": false,
+      "previous": 83,
+      "branches": [
+        
+      ]
+    }
+  },
+  ...
+]
+```
+
+### Retrieve weapons that are craftable
+```sh
+curl -G https://mhw-db.com/weapons --data-urlencode 'q={"crafting.craftable": true}'
+```
+
+```
+[
+  {
+    "id": 1,
+    "slug": "buster-sword-1",
+    "name": "Buster Sword 1",
+    "type": "great-sword",
+    "rarity": 1,
+    "attributes": {
+      "attack": 384,
+      "sharpnessRed": 25,
+      "sharpnessOrange": 12,
+      "sharpnessYellow": 13
+    },
+    "crafting": {
+      "craftable": true,
+      "previous": null,
+      "branches": [
+        2
+      ]
     }
   },
   ...
