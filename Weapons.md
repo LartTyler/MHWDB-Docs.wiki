@@ -23,7 +23,15 @@
 |name|String|The weapon's name|
 |type|Enum&lt;[WeaponType](#weapon-types)&gt;|The type of the weapon|
 |rarity|Integer|The weapon's rarity level|
-|attributes|[Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
+|attributes|See [Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
+|crafting|See [Craftin](#crafting)|An object containing crafting information for this weapon|
+
+## Crafting
+|Field|Type|Description|
+|:---|:---|:---|
+|craftable|Boolean|Whether or not the item can be directly crafted|
+|previous|Integer|The ID of the weapon the weapon upgrades from, or `null` if the weapon is at the top of the upgrade tree|
+|branches|Array&lt;Integer&gt;|An array of weapon IDs that the weapon can upgrade into|
 
 ## Sharpness Information
 There are several attributes on weapons that are prefixed by "sharpness", followed by a color; one of red, orange, yellow, green, blue or white, in order of ascending sharpness. Each number can be between 0 and 100, and in total, they will never exceed 100.
