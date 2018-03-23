@@ -12,6 +12,7 @@
     - [Retrieve all fire element weapons](#retrieve-all-fire-element-weapons)
     - [Retrieve weapons with white sharpness](#retrieve-weapons-with-white-sharpness)
     - [Retrieve weapons that are craftable](#retrieve-weapons-that-are-craftable)
+    - [Retrieve weapons that upgrade using Deviljho materials](#retrieve-weapons-that-upgrade-using-deviljho-materials)
 
 # Endpoints
 |Endpoint|Description|
