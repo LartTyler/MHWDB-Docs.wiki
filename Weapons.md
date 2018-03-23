@@ -21,6 +21,55 @@
 |/weapons/{idOrSlug}|Returns a weapon with the specified ID or slug.|
 
 # Fields
+|Field|Type|Description|
+|:---|:---|:---|
+|id|Integer|The weapon's ID|
+|slug|String|A human readable unique identifier|
+|name|String|The weapon's name|
+|type|Enum&lt;[WeaponType](#weapon-types)&gt;|The type of the weapon|
+|rarity|Integer|The weapon's rarity level|
+|attributes|See [Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
+|crafting|See [Crafting](#crafting)|An object containing crafting information for this weapon|
+
+## Crafting
+|Field|Type|Description|
+|:---|:---|:---|
+|craftable|Boolean|Whether or not the item can be directly crafted|
+|previous|Integer|The ID of the weapon the weapon upgrades from, or `null` if the weapon is at the top of the upgrade tree|
+|branches|Array&lt;Integer&gt;|An array of weapon IDs that the weapon can upgrade into|
+|craftingMaterials|Array&lt;[MaterialCost](#material-cost)&gt;|An array containing crafting cost information|
+|upgradeMaterials|Array&lt;[MaterialCost](#material-cost)&gt;|An array containing upgrade cost information|
+
+## Material Cost
+A material cost object contains two fields, the `quantity` field which indicates how many of the item is needed, and the `item` field, which describes the needed item.
+
+|Field|Type|Description|
+|:---|:---|:---|
+|quantity|Integer|The quantity of the material required|
+|item|[Item](https://github.com/LartTyler/MHWDB-Docs/wiki/Items)|The item required|
+
+## Sharpness Information
+There are several attributes on weapons that are prefixed by "sharpness", followed by a color; one of red, orange, yellow, green, blue or white, in order of ascending sharpness. Each number can be between 0 and 100, and in total, they will never exceed 100.
+
+## Weapon Types
+A weapon type is one of the following values:
+
+- great-sword
+- long-sword
+- sword-and-shield
+- dual-blades
+- hammer
+- hunting-horn
+- lance
+- gunlance
+- switch-axe
+- charge-blade
+- insect-glaive
+- light-bowgun
+- heavy-bowgun
+- bow
+
+# Examples
 A full Weapon object will look something like this:
 ```
 {
@@ -79,55 +128,6 @@ A full Weapon object will look something like this:
 }
 ```
 
-|Field|Type|Description|
-|:---|:---|:---|
-|id|Integer|The weapon's ID|
-|slug|String|A human readable unique identifier|
-|name|String|The weapon's name|
-|type|Enum&lt;[WeaponType](#weapon-types)&gt;|The type of the weapon|
-|rarity|Integer|The weapon's rarity level|
-|attributes|See [Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
-|crafting|See [Crafting](#crafting)|An object containing crafting information for this weapon|
-
-## Crafting
-|Field|Type|Description|
-|:---|:---|:---|
-|craftable|Boolean|Whether or not the item can be directly crafted|
-|previous|Integer|The ID of the weapon the weapon upgrades from, or `null` if the weapon is at the top of the upgrade tree|
-|branches|Array&lt;Integer&gt;|An array of weapon IDs that the weapon can upgrade into|
-|craftingMaterials|Array&lt;[MaterialCost](#material-cost)&gt;|An array containing crafting cost information|
-|upgradeMaterials|Array&lt;[MaterialCost](#material-cost)&gt;|An array containing upgrade cost information|
-
-## Material Cost
-A material cost object contains two fields, the `quantity` field which indicates how many of the item is needed, and the `item` field, which describes the needed item.
-
-|Field|Type|Description|
-|:---|:---|:---|
-|quantity|Integer|The quantity of the material required|
-|item|[Item](https://github.com/LartTyler/MHWDB-Docs/wiki/Items)|The item required|
-
-## Sharpness Information
-There are several attributes on weapons that are prefixed by "sharpness", followed by a color; one of red, orange, yellow, green, blue or white, in order of ascending sharpness. Each number can be between 0 and 100, and in total, they will never exceed 100.
-
-## Weapon Types
-A weapon type is one of the following values:
-
-- great-sword
-- long-sword
-- sword-and-shield
-- dual-blades
-- hammer
-- hunting-horn
-- lance
-- gunlance
-- switch-axe
-- charge-blade
-- insect-glaive
-- light-bowgun
-- heavy-bowgun
-- bow
-
-# Examples
 ### Retrieve all weapons
 ```sh
 curl -G https://mhw-db.com/weapons
