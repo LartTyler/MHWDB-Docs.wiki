@@ -64,7 +64,8 @@ Output:
 
 ### Retrieve items containing the string "Deviljho"
 ```sh
-curl -G https://mhw-db.com/items --data-urlencode 'q={"name": {"$like": "%Deviljho%"}}'
+curl -G https://mhw-db.com/items \
+--data-urlencode 'q={"name": {"$like": "%Deviljho%"}}'
 ```
 
 Output:
