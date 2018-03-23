@@ -12,6 +12,7 @@
     - [Decorations](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations)
         - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations#examples)
     - [Items](https://github.com/LartTyler/MHWDB-Docs/wiki/Items)
+        - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Items#examples)
     - [Skills](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)
         - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills#examples)
         - [Skill Ranks](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)
