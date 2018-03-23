@@ -21,16 +21,6 @@
 |/weapons/{idOrSlug}|Returns a weapon with the specified ID or slug.|
 
 # Fields
-|Field|Type|Description|
-|:---|:---|:---|
-|id|Integer|The weapon's ID|
-|slug|String|A human readable unique identifier|
-|name|String|The weapon's name|
-|type|Enum&lt;[WeaponType](#weapon-types)&gt;|The type of the weapon|
-|rarity|Integer|The weapon's rarity level|
-|attributes|See [Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
-|crafting|See [Crafting](#crafting)|An object containing crafting information for this weapon|
-
 A full Weapon object will look something like this:
 ```
 {
@@ -88,6 +78,16 @@ A full Weapon object will look something like this:
   }
 }
 ```
+
+|Field|Type|Description|
+|:---|:---|:---|
+|id|Integer|The weapon's ID|
+|slug|String|A human readable unique identifier|
+|name|String|The weapon's name|
+|type|Enum&lt;[WeaponType](#weapon-types)&gt;|The type of the weapon|
+|rarity|Integer|The weapon's rarity level|
+|attributes|See [Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
+|crafting|See [Crafting](#crafting)|An object containing crafting information for this weapon|
 
 ## Crafting
 |Field|Type|Description|
