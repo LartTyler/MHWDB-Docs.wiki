@@ -11,6 +11,7 @@ The base domain for the API is <https://mhw-db.com>. Both HTTP and HTTPS connect
 |/armor|Returns a collection of all armor pieces|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)|
 |/charms|Returns a collection of all charms|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)|
 |/decorations|Returns a collection of all decorations|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations)|
+|/items|Returns a collection of all items|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Items)|
 |/skills|Returns a collection of all skills and their ranks|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Skills)|
 |/weapons|Returns a collection of all weapons|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons)|
 
@@ -20,7 +21,6 @@ I'll be pushing out updates as frequently as I can, with the goal of getting as 
 ### Planned Features
 - Weapon Upgrade Trees
     - This is partially implemented, in the `crafting` field of both `/weapons` endpoints. There will be a more complete method of pulling full upgrade trees coming in the near future.
-- Equipment Material Costs
 - Monster Info (drops, stats, etc.)
 
 ## Reporting Bugs / Mistakes
