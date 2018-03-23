@@ -31,6 +31,64 @@
 |attributes|See [Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
 |crafting|See [Crafting](#crafting)|An object containing crafting information for this weapon|
 
+A full Weapon object will look something like this:
+```json
+{
+  "id": 878,
+  "slug": "flammenkaefer",
+  "name": "Flammenkaefer",
+  "type": "insect-glaive",
+  "rarity": 3,
+  "attributes": {
+    "attack": 403,
+    "elementDamage": 210,
+    "elementType": "Fire",
+    "boostType": "Blunt Boost",
+    "sharpnessRed": 30,
+    "sharpnessOrange": 17,
+    "sharpnessYellow": 8,
+    "sharpnessGreen": 7
+  },
+  "crafting": {
+    "craftable": true,
+    "previous": 870,
+    "branches": [
+      879
+    ],
+    "craftingMaterials": [
+      {
+        "quantity": 5,
+        "item": {
+          "id": 265,
+          "name": "Anjanath Fang",
+          "description": "Anjanath material. Obtained by breaking its head. Sharp, used in many weapons.",
+          "rarity": 0,
+          "sellPrice": 0,
+          "buyPrice": 0,
+          "carryLimit": 0
+        }
+      },
+      ...
+    ],
+    "upgradeMaterials": [
+      {
+        "quantity": 3,
+        "item": {
+          "id": 265,
+          "name": "Anjanath Fang",
+          "description": "Anjanath material. Obtained by breaking its head. Sharp, used in many weapons.",
+          "rarity": 0,
+          "sellPrice": 0,
+          "buyPrice": 0,
+          "carryLimit": 0
+        }
+      },
+      ...
+    ]
+  }
+}
+```
+
 ## Crafting
 |Field|Type|Description|
 |:---|:---|:---|
