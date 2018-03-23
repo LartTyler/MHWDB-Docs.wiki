@@ -1,6 +1,7 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
     - [Crafting](#crafting)
+    - [Material Cost](#material-cost)
     - [Sharpness Information](#sharpness-information)
     - [Weapon Types](#weapon-types)
 - [Examples](#examples)
@@ -35,6 +36,16 @@
 |craftable|Boolean|Whether or not the item can be directly crafted|
 |previous|Integer|The ID of the weapon the weapon upgrades from, or `null` if the weapon is at the top of the upgrade tree|
 |branches|Array&lt;Integer&gt;|An array of weapon IDs that the weapon can upgrade into|
+|craftingMaterials|Array&lt;[MaterialCost](#material-cost)&gt;|An array containing crafting cost information|
+|upgradeMaterials|Array&lt;[MaterialCost](#material-cost)&gt;|An array containing upgrade cost information|
+
+## Material Cost
+A material cost object contains two fields, the `quantity` field which indicates how many of the item is needed, and the `item` field, which describes the needed item.
+
+|Field|Type|Description|
+|:---|:---|:---|
+|quantity|Integer|The quantity of the material required|
+|item|[Item](https://github.com/LartTyler/MHWDB-Docs/wiki/Items)|The item required|
 
 ## Sharpness Information
 There are several attributes on weapons that are prefixed by "sharpness", followed by a color; one of red, orange, yellow, green, blue or white, in order of ascending sharpness. Each number can be between 0 and 100, and in total, they will never exceed 100.
@@ -288,6 +299,57 @@ Output:
       "previous": null,
       "branches": [
         2
+      ]
+    }
+  },
+  ...
+]
+```
+
+### Retrieve weapons that upgrade using Deviljho materials
+```sh
+curl -G https://mhw-db.com/weapons \
+--data-urlencode 'q={"crafting.upgradeMaterials.item.name":{"$like": "%Deviljho%"}}'
+```
+
+Output:
+```
+[
+  {
+    "id": 1151,
+    "slug": "anguish",
+    "name": "Anguish",
+    "type": "great-sword",
+    "rarity": 7,
+    "attributes": {
+      "attack": 1104,
+      "elementDamage": 240,
+      "elementType": "Dragon",
+      "sharpnessRed": 15,
+      "sharpnessOrange": 30,
+      "sharpnessYellow": 20,
+      "sharpnessGreen": 15,
+      "sharpnessBlue": 7
+    },
+    "crafting": {
+      "craftable": false,
+      "previous": 1150,
+      "branches": [],
+      "craftingMaterials": [],
+      "upgradeMaterials": [
+        {
+          "quantity": 1,
+          "item": {
+            "id": 523,
+            "name": "Deviljho Gem",
+            "description": "A rare gem said to have formed iwithin Deviljho tissue. Used to dramaticaly improve gear.",
+            "rarity": 0,
+            "sellPrice": 0,
+            "buyPrice": 0,
+            "carryLimit": 0
+          }
+        },
+        ...
       ]
     }
   },
