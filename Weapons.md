@@ -32,7 +32,7 @@
 |crafting|See [Crafting](#crafting)|An object containing crafting information for this weapon|
 
 A full Weapon object will look something like this:
-```json
+```
 {
   "id": 878,
   "slug": "flammenkaefer",
@@ -182,7 +182,7 @@ curl -G https://mhw-db.com/weapons/buster-sword-1
 
 Output:
 ```json
-
+{
   "id": 1,
   "slug": "buster-sword-1",
   "name": "Buster Sword 1",
