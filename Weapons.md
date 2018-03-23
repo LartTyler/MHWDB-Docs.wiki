@@ -94,7 +94,22 @@ curl -G https://mhw-db.com/weapons
       "previous": null,
       "branches": [
         2
-      ]
+      ],
+      "craftingMaterials": [
+        {
+          "quantity": 1,
+          "item": {
+            "id": 116,
+            "name": "Iron Ore",
+            "description": "Ore that can be smelted into metal and used for many different purposes.",
+            "rarity": 0,
+            "sellPrice": 0,
+            "buyPrice": 0,
+            "carryLimit": 0
+          }
+        }
+      ],
+      "upgradeMaterials": []
     }
   },
   ...
@@ -109,7 +124,7 @@ curl -G https://mhw-db.com/weapons/buster-sword-1
 
 Output:
 ```json
-{
+
   "id": 1,
   "slug": "buster-sword-1",
   "name": "Buster Sword 1",
@@ -126,7 +141,22 @@ Output:
     "previous": null,
     "branches": [
       2
-    ]
+    ],
+    "craftingMaterials": [
+      {
+        "quantity": 1,
+        "item": {
+          "id": 116,
+          "name": "Iron Ore",
+          "description": "Ore that can be smelted into metal and used for many different purposes.",
+          "rarity": 0,
+          "sellPrice": 0,
+          "buyPrice": 0,
+          "carryLimit": 0
+        }
+      }
+    ],
+    "upgradeMaterials": []
   }
 }
 ```
@@ -157,7 +187,22 @@ Output:
       "previous": null,
       "branches": [
         832
-      ]
+      ],
+      "craftingMaterials": [
+        {
+          "quantity": 1,
+          "item": {
+            "id": 116,
+            "name": "Iron Ore",
+            "description": "Ore that can be smelted into metal and used for many different purposes.",
+            "rarity": 0,
+            "sellPrice": 0,
+            "buyPrice": 0,
+            "carryLimit": 0
+          }
+        }
+      ],
+      "upgradeMaterials": []
     }
   },
   ...
@@ -190,6 +235,22 @@ Output:
       "previous": 3,
       "branches": [
         5
+      ],
+      "craftingMaterials": [],
+      "upgradeMaterials": [
+        {
+          "quantity": 2,
+          "item": {
+            "id": 118,
+            "name": "Dragonite Ore",
+            "description": "An ore that yields metal superior to that of Machalite. Invaluable for making durable armor.",
+            "rarity": 0,
+            "sellPrice": 0,
+            "buyPrice": 0,
+            "carryLimit": 0
+          }
+        },
+        ...
       ]
     }
   },
@@ -213,22 +274,37 @@ Output:
     "rarity": 6,
     "attributes": {
       "attack": 768,
-      "elementType": "Fire",
+      "slotsRank2": 1,
+      "slotsRank1": 1,
       "elementDamage": 270,
-      "elementHidden": false,
+      "elementType": "Fire",
       "sharpnessRed": 25,
       "sharpnessOrange": 12,
       "sharpnessYellow": 13,
       "sharpnessGreen": 20,
-      "sharpnessBlue": 5,
-      "slotsRank2": 1,
-      "slotsRank1": 1
+      "sharpnessBlue": 5
     },
     "crafting": {
       "craftable": false,
       "previous": 28,
       "branches": [
         32
+      ],
+      "craftingMaterials": [],
+      "upgradeMaterials": [
+        {
+          "quantity": 2,
+          "item": {
+            "id": 389,
+            "name": "Lavasioth Fang+",
+            "description": "Rare Lavasioth material. Obtained by breaking its head. Sharp, used in many weapons.",
+            "rarity": 0,
+            "sellPrice": 0,
+            "buyPrice": 0,
+            "carryLimit": 0
+          }
+        },
+        ...
       ]
     }
   },
@@ -252,22 +328,35 @@ Output:
     "rarity": 8,
     "attributes": {
       "attack": 816,
-      "elementType": "Dragon",
+      "slotsRank3": 2,
       "elementDamage": 210,
-      "elementHidden": false,
+      "elementType": "Dragon",
       "sharpnessRed": 32,
       "sharpnessOrange": 8,
       "sharpnessYellow": 15,
       "sharpnessGreen": 20,
       "sharpnessBlue": 10,
-      "sharpnessWhite": 2,
-      "slotsRank3": 2
+      "sharpnessWhite": 2
     },
     "crafting": {
       "craftable": false,
       "previous": 83,
-      "branches": [
-        
+      "branches": [],
+      "craftingMaterials": [],
+      "upgradeMaterials": [
+        {
+          "quantity": 4,
+          "item": {
+            "id": 441,
+            "name": "Xeno'jiiva Claw",
+            "description": "A rare Xeno'jiiva claw, said to cleave soul from flesh.",
+            "rarity": 0,
+            "sellPrice": 0,
+            "buyPrice": 0,
+            "carryLimit": 0
+          }
+        },
+        ...
       ]
     }
   },
@@ -300,7 +389,23 @@ Output:
       "previous": null,
       "branches": [
         2
-      ]
+      ],
+      "craftingMaterials": [
+        {
+          "quantity": 1,
+          "item": {
+            "id": 116,
+            "name": "Iron Ore",
+            "description": "Ore that can be smelted into metal and used for many different purposes.",
+            "rarity": 0,
+            "sellPrice": 0,
+            "buyPrice": 0,
+            "carryLimit": 0
+          }
+        },
+        ...
+      ],
+      "upgradeMaterials": []
     }
   },
   ...
