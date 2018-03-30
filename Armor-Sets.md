@@ -1,5 +1,6 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
+- [Examples](#examples)
 
 # Endpoints
 |Endpoint|Description|
@@ -14,3 +15,6 @@
 |name|String|The name of the armor set|
 |rank|See [Armor Rank](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#armor-rank)|The rank of the armor set|
 |pieces|Array&lt;[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)&gt;|An array of armor pieces that are part of the set|
+
+# Examples
+Coming soon.
