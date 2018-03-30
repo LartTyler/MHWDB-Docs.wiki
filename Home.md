@@ -9,6 +9,7 @@ The base domain for the API is <https://mhw-db.com>. Both HTTP and HTTPS connect
 |Endpoint|Description|Further Reading|
 |:---|:---|:---|
 |/armor|Returns a collection of all armor pieces|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)|
+|**New!** /armor/sets|Returns a collection of all armor sets|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor-Sets)|
 |/charms|Returns a collection of all charms|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)|
 |/decorations|Returns a collection of all decorations|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations)|
 |/items|Returns a collection of all items|[Link](https://github.com/LartTyler/MHWDB-Docs/wiki/Items)|
