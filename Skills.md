@@ -17,6 +17,7 @@
 |id|Integer|The skill's ID|
 |slug|String|A human readable unique identifier|
 |name|String|The skill's name|
+|description|String|A short description of the skill|
 |ranks|Collection&lt;[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)&gt;|A collection of available ranks for the skill, in ascending level order|
 
 # Examples
@@ -62,6 +63,7 @@ Output:
         "slug": "poison-resistance-rank-3"
       }
     ],
+    "description": "Grants protection against the effects of poison.",
     "id": 1,
     "slug": "poison-resistance"
   },
@@ -111,6 +113,7 @@ Output:
       "slug": "poison-resistance-rank-3"
     }
   ],
+  "description": "Grants protection against the effects of poison.",
   "id": 1,
   "slug": "poison-resistance"
 }
@@ -202,6 +205,7 @@ Output:
         "slug": "attack-boost-rank-7"
       }
     ],
+    "description": "Increases attack power. Also improves affinity at higher levels.",
     "id": 15,
     "slug": "attack-boost"
   },
