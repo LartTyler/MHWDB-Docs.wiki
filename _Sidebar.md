@@ -7,6 +7,8 @@
 - API Objects and Endpoints
     - [Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)
         - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#examples)
+    - [Armor Sets](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor-Sets)
+        - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor-Sets#examples)
     - [Charms](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms)
         - [Examples](https://github.com/LartTyler/MHWDB-Docs/wiki/Charms#examples)
     - [Decorations](https://github.com/LartTyler/MHWDB-Docs/wiki/Decorations)
