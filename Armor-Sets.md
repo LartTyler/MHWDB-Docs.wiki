@@ -172,7 +172,7 @@ curl -G https://mhw-db.com/armor/sets/1
 ```
 
 Output:
-```json
+```
 {
   "name": "Leather",
   "rank": "low",
