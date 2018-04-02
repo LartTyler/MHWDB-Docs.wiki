@@ -23,6 +23,7 @@
 |name|String|The name of the armor piece|
 |type|Enum&lt;[ArmorType](#armor-type)&gt;|The type of the armor piece|
 |rank|Enum&lt;[ArmorRank](#armor-rank)&gt;|The rank of the armor piece|
+|rarity|Integer|The armor piece's rarity|
 |attributes|[Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing how the armor affects player attributes|
 |skills|Collection&lt;[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)&gt;|A collection of skills that the armor provides|
 
