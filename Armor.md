@@ -46,6 +46,7 @@ A sample Armor object looks like this.
     }
   ],
   "rank": "low",
+  "rarity": 1,
   "id": 1,
   "slug": "leather-headgear",
   "attributes": {
@@ -95,6 +96,7 @@ Output:
       }
     ],
     "rank": "low",
+    "rarity": 1,
     "id": 1,
     "slug": "leather-headgear",
     "attributes": {
@@ -130,6 +132,7 @@ Output:
     }
   ],
   "rank": "low",
+  "rarity": 1,
   "id": 1,
   "slug": "leather-headgear",
   "attributes": {
@@ -164,6 +167,7 @@ Output:
       }
     ],
     "rank": "high",
+    "rarity": 5,
     "id": 154,
     "slug": "leather-headgear-alpha",
     "attributes": {
@@ -210,6 +214,7 @@ Output:
       }
     ],
     "rank": "high",
+    "rarity": 6,
     "id": 361,
     "slug": "rath-heart-helm-alpha",
     "attributes": {
@@ -248,6 +253,7 @@ Output
       }
     ],
     "rank": "low",
+    "rarity": 100,
     "id": 100,
     "slug": "lumu-mail",
     "attributes": {
