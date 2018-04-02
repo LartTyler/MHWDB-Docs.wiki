@@ -1,1 +1,1 @@
-These documents are currently a work in progress. If you notice any mistakes, typos, or if you find any issues in the API itself, please contact me at <tyler@lartonoix.com>.
+These documents are currently a work in progress. If you notice any mistakes, typos, or if you find any issues in the API itself, please [open an issue](https://github.com/LartTyler/MHWDB-Docs/issues), or contact me at <tyler@lartonoix.com>.
