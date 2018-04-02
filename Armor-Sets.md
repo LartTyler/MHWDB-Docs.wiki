@@ -19,9 +19,9 @@
 |rank|See [Armor Rank](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#armor-rank)|The rank of the armor set|
 |pieces|Array&lt;[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)&gt;|An array of armor pieces that are part of the set|
 
-A sample ArmorSet object looks like this.
+A sample ArmorSet object looks like this (some fields are truncated).
 
-```json
+```
 {
   "name": "Leather",
   "rank": "low",
@@ -51,70 +51,7 @@ A sample ArmorSet object looks like this.
         "resistFire": 2
       }
     },
-    {
-      "name": "Leather Mail",
-      "type": "chest",
-      "skills": [
-        
-      ],
-      "rank": "low",
-      "armorSet": 1,
-      "rarity": 1,
-      "id": 2,
-      "slug": "leather-mail",
-      "attributes": {
-        "defense": 2,
-        "resistFire": 2
-      }
-    },
-    {
-      "name": "Leather Gloves",
-      "type": "gloves",
-      "skills": [
-        
-      ],
-      "rank": "low",
-      "armorSet": 1,
-      "rarity": 1,
-      "id": 3,
-      "slug": "leather-gloves",
-      "attributes": {
-        "defense": 2,
-        "resistFire": 2
-      }
-    },
-    {
-      "name": "Leather Belt",
-      "type": "waist",
-      "skills": [
-        
-      ],
-      "rank": "low",
-      "armorSet": 1,
-      "rarity": 1,
-      "id": 4,
-      "slug": "leather-belt",
-      "attributes": {
-        "defense": 2,
-        "resistFire": 2
-      }
-    },
-    {
-      "name": "Leather Trousers",
-      "type": "legs",
-      "skills": [
-        
-      ],
-      "rank": "low",
-      "armorSet": 1,
-      "rarity": 1,
-      "id": 5,
-      "slug": "leather-trousers",
-      "attributes": {
-        "defense": 2,
-        "resistFire": 2
-      }
-    }
+    ...
   ],
   "id": 1
 }
