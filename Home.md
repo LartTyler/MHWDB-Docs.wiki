@@ -1,4 +1,4 @@
-# Notice
+# Important Notice Regarding SSL Connections
 While setting up Cloudflare CDN for the (soon to be available) armor and weapon images / icons, I inadvertently broke SSL support for [mhw-db.com](mhw-db.com). A new SSL certificate is currently being issued, but it's taking a while to process. I apologize for any inconvenience this might cause!
 
 ## Basic Info
