@@ -1,5 +1,5 @@
 # Notice
-While setting up Cloudflare CDN for the (soon to be available) armor and weapon images / icons, I inadvertently broke SSL support for [mhw-db.com](mhw-db.com). A new SSL certificate is currently being issued, but it's take a while to process. I apologize for any inconvenience this might cause!
+While setting up Cloudflare CDN for the (soon to be available) armor and weapon images / icons, I inadvertently broke SSL support for [mhw-db.com](mhw-db.com). A new SSL certificate is currently being issued, but it's taking a while to process. I apologize for any inconvenience this might cause!
 
 ## Basic Info
 This API is currently in development. As such, some information may be incomplete or missing. Please feel free to contact me at <tyler@lartonoix.com> with any feedback or requests!
