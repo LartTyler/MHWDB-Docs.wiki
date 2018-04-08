@@ -30,6 +30,7 @@ An attributes object is a collection of key-value pairs describing attributes in
 |attack|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |affinity|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |damageType|See [Damage Types](#damage-types)|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
+|elderseal|See [Elderseal Types](#elderseal-types)|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementType|See [Element Types](#element-types)|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementDamage|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementHidden|Boolean|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
@@ -112,6 +113,13 @@ A deviation may be one of the following values:
 - Low
 - Average
 - High
+
+## Elderseal Types
+An elderseal type may be one of the following values:
+
+- low
+- average
+- high
 
 ## Element Types
 An element type is one of the following values:
