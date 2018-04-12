@@ -77,8 +77,10 @@ A sample Armor object looks like this.
 ## Armor Assets
 |Field|Type|Description|
 |:---|:---|:---|
-|imageMale|String|The male version of the image asset|
-|imageFemale|String|The female version of the image asset|
+|imageMale|String|The URL for the male version of the image asset|
+|imageFemale|String|The URL for the female version of the image asset|
+
+You are free to hotlink directly to the image assets, and do not need to cache them locally if you don't want to. Please bear in mind, the image URLs may change following an update.
 
 ## Armor Type
 An armor type is one of the following values:
