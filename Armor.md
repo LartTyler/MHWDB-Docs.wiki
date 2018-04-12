@@ -2,6 +2,7 @@
 - [Fields](#fields)
     - [Armor Types](#armor-type)
     - [Armor Ranks](#armor-rank)
+    - [Armor Assets](#armor-assets)
 - [Examples](#examples)
     - [Retrieve all armor pieces](#retrieve-all-armor-pieces)
     - [Retrieve one armor piece by it's ID or slug](#retrieve-one-armor-piece-by-its-id-or-slug)
@@ -26,35 +27,58 @@
 |rarity|Integer|The armor piece's rarity|
 |attributes|[Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing how the armor affects player attributes|
 |skills|Collection&lt;[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)&gt;|A collection of skills that the armor provides|
+|assets|[ArmorAssets](#armor-assets)|A collection of image assets available for the armor piece|
 
 A sample Armor object looks like this.
 
 ```json
 {
+  "id": 1,
+  "slug": "leather-headgear",
   "name": "Leather Headgear",
   "type": "head",
+  "rank": "low",
+  "rarity": 1,
+  "attributes": {
+    "defense": 2,
+    "resistFire": 2
+  },
   "skills": [
     {
+      "id": 207,
+      "slug": "hunger-resistance-rank-1",
       "skill": 67,
       "level": 1,
       "description": "Extends the time until your stamina cap decreases by 30%.",
       "modifiers": [
         
-      ],
-      "id": 207,
-      "slug": "hunger-resistance-rank-1"
+      ]
     }
   ],
-  "rank": "low",
-  "rarity": 1,
-  "id": 1,
-  "slug": "leather-headgear",
-  "attributes": {
-    "defense": 2,
-    "resistFire": 2
+  "armorSet": {
+    "id": 1,
+    "name": "Leather",
+    "rank": "low",
+    "pieces": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "assets": {
+    "imageMale": "https://assets.mhw-db.com/armor/0c3c7586ed8b763a29b0fb6cb1b11518.e5f105b7b926b37b9deb7261b9b5429618850e33.png",
+    "imageFemale": "https://assets.mhw-db.com/armor/5fa9899019adb65261129059e30504b1.9c3d0741692bc8b3b96e92e75feb2ba8a68110d4.png"
   }
 }
 ```
+
+## Armor Assets
+|Field|Type|Description|
+|:---|:---|:---|
+|imageMale|String|The male version of the image asset|
+|imageFemale|String|The female version of the image asset|
 
 ## Armor Type
 An armor type is one of the following values:
@@ -81,27 +105,43 @@ Output:
 ```
 [
   {
+    "id": 1,
+    "slug": "leather-headgear",
     "name": "Leather Headgear",
     "type": "head",
+    "rank": "low",
+    "rarity": 1,
+    "attributes": {
+      "defense": 2,
+      "resistFire": 2
+    },
     "skills": [
       {
+        "id": 207,
+        "slug": "hunger-resistance-rank-1",
         "skill": 67,
         "level": 1,
         "description": "Extends the time until your stamina cap decreases by 30%.",
         "modifiers": [
           
-        ],
-        "id": 207,
-        "slug": "hunger-resistance-rank-1"
+        ]
       }
     ],
-    "rank": "low",
-    "rarity": 1,
-    "id": 1,
-    "slug": "leather-headgear",
-    "attributes": {
-      "defense": 2,
-      "resistFire": 2
+    "armorSet": {
+      "id": 1,
+      "name": "Leather",
+      "rank": "low",
+      "pieces": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "assets": {
+      "imageMale": "https://assets.mhw-db.com/armor/0c3c7586ed8b763a29b0fb6cb1b11518.e5f105b7b926b37b9deb7261b9b5429618850e33.png",
+      "imageFemale": "https://assets.mhw-db.com/armor/5fa9899019adb65261129059e30504b1.9c3d0741692bc8b3b96e92e75feb2ba8a68110d4.png"
     }
   },
   ...
@@ -117,27 +157,43 @@ curl -G https://mhw-db.com/armor/leather-headgear
 Output:
 ```json
 {
+  "id": 1,
+  "slug": "leather-headgear",
   "name": "Leather Headgear",
   "type": "head",
+  "rank": "low",
+  "rarity": 1,
+  "attributes": {
+    "defense": 2,
+    "resistFire": 2
+  },
   "skills": [
     {
+      "id": 207,
+      "slug": "hunger-resistance-rank-1",
       "skill": 67,
       "level": 1,
       "description": "Extends the time until your stamina cap decreases by 30%.",
       "modifiers": [
         
-      ],
-      "id": 207,
-      "slug": "hunger-resistance-rank-1"
+      ]
     }
   ],
-  "rank": "low",
-  "rarity": 1,
-  "id": 1,
-  "slug": "leather-headgear",
-  "attributes": {
-    "defense": 2,
-    "resistFire": 2
+  "armorSet": {
+    "id": 1,
+    "name": "Leather",
+    "rank": "low",
+    "pieces": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "assets": {
+    "imageMale": "https://assets.mhw-db.com/armor/0c3c7586ed8b763a29b0fb6cb1b11518.e5f105b7b926b37b9deb7261b9b5429618850e33.png",
+    "imageFemale": "https://assets.mhw-db.com/armor/5fa9899019adb65261129059e30504b1.9c3d0741692bc8b3b96e92e75feb2ba8a68110d4.png"
   }
 }
 ```
@@ -189,39 +245,55 @@ Output:
 ```
 [
   {
-    "name": "Rath Heart Helm Alpha",
-    "type": "head",
-    "skills": [
-      {
-        "skill": 31,
-        "level": 1,
-        "description": "Poison buildup +5% Bonus: +10",
-        "modifiers": [
-          
-        ],
-        "id": 105,
-        "slug": "poison-attack-rank-1"
-      },
-      {
-        "skill": 69,
-        "level": 1,
-        "description": "Slightly extends evasion distance.",
-        "modifiers": [
-          
-        ],
-        "id": 215,
-        "slug": "evade-extender-rank-1"
-      }
-    ],
-    "rank": "high",
-    "rarity": 6,
     "id": 361,
     "slug": "rath-heart-helm-alpha",
+    "name": "Rath Heart Helm Alpha",
+    "type": "head",
+    "rank": "high",
+    "rarity": 6,
     "attributes": {
       "defense": 52,
       "resistFire": 3,
       "resistThunder": -3,
       "resistDragon": -4
+    },
+    "skills": [
+      {
+        "id": 105,
+        "slug": "poison-attack-rank-1",
+        "skill": 31,
+        "level": 1,
+        "description": "Poison buildup +5% Bonus: +10",
+        "modifiers": [
+          
+        ]
+      },
+      {
+        "id": 215,
+        "slug": "evade-extender-rank-1",
+        "skill": 69,
+        "level": 1,
+        "description": "Slightly extends evasion distance.",
+        "modifiers": [
+          
+        ]
+      }
+    ],
+    "armorSet": {
+      "id": 81,
+      "name": "Rath Heart Alpha",
+      "rank": "high",
+      "pieces": [
+        361,
+        362,
+        363,
+        364,
+        365
+      ]
+    },
+    "assets": {
+      "imageMale": "https://assets.mhw-db.com/armor/36aeb667c06ac8733a72a386fee3dc95.aa788d0fffd68233364791a058d1893e041267e6.png",
+      "imageFemale": "https://assets.mhw-db.com/armor/a6ac7d90584e815661301f4b6bba05ea.167231c9a0a5b128451443b4eb891c5ed79cd50f.png"
     }
   },
   ...
@@ -238,29 +310,45 @@ Output
 ```
 [
   {
-    "name": "Lumu Mail",
-    "type": "chest",
-    "skills": [
-      {
-        "skill": 49,
-        "level": 1,
-        "description": "Makes it easier to mount monsters and down mounted monsters.",
-        "modifiers": [
-          
-        ],
-        "id": 159,
-        "slug": "master-mounter-rank-1"
-      }
-    ],
-    "rank": "low",
-    "rarity": 100,
     "id": 100,
     "slug": "lumu-mail",
+    "name": "Lumu Mail",
+    "type": "chest",
+    "rank": "low",
+    "rarity": 3,
     "attributes": {
       "defense": 20,
       "resistFire": -3,
       "resistWater": 2,
       "resistIce": 1
+    },
+    "skills": [
+      {
+        "id": 159,
+        "slug": "master-mounter-rank-1",
+        "skill": 49,
+        "level": 1,
+        "description": "Makes it easier to mount monsters and down mounted monsters.",
+        "modifiers": [
+          
+        ]
+      }
+    ],
+    "armorSet": {
+      "id": 23,
+      "name": "Lumu",
+      "rank": "low",
+      "pieces": [
+        99,
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "assets": {
+      "imageMale": "https://assets.mhw-db.com/armor/27e504fba6635bf7fd4dbe64442bca3b.c22ce56ea07c382a55106dfc86d93cb536f41536.png",
+      "imageFemale": "https://assets.mhw-db.com/armor/6a322ccd540b0290f25df2e1f2ed5058.2eafe1c11dfce458567a5af97361a6cc01696a19.png"
     }
   },
   ...
