@@ -34,9 +34,9 @@ An attributes object is a collection of key-value pairs describing attributes in
 |elementType|See [Element Types](#element-types)|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementDamage|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |elementHidden|Boolean|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|elementType2|See [Element Types](#element-types)|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) with dual element types only|
-|elementDamage2|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) with dual element types only|
-|elementHidden2|Boolean|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) with dual element types only|
+|elementType2|See [Element Types](#element-types)|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) with dual elements only|
+|elementDamage2|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) with dual elements only|
+|elementHidden2|Boolean|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) with dual elements only|
 |sharpnessRed|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |sharpnessOrange|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |sharpnessYellow|Integer|[Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
