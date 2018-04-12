@@ -1,7 +1,7 @@
+- [[#6](https://github.com/LartTyler/MHWDB-Docs/issues/6#issuecomment-380667750)] Some armor pieces do not have image assets for one gender, despite being wearable by both genders.
+- [[#6](https://github.com/LartTyler/MHWDB-Docs/issues/6#issuecomment-380667750)] Some armor pieces list the wrong image asset. 
 - [[#10](https://github.com/LartTyler/MHWDB-Docs/issues/10#issuecomment-379540639)] Elderseal values are not available for the following weapon types:
     - insect-glaive
     - light-bowgun
     - heavy-bowgun
 - [[#11](https://github.com/LartTyler/MHWDB-Docs/issues/11)] The `elementType` field on weapons with more than one element (such as [Fire and Ice](https://mhw-db.com/weapons/343)) does not contain a valid element type.
-- [[#6](https://github.com/LartTyler/MHWDB-Docs/issues/6#issuecomment-380667750)] Some armor pieces do not have image assets for one gender, despite being wearable by both genders.
-- [[#6](https://github.com/LartTyler/MHWDB-Docs/issues/6#issuecomment-380667750)] Some armor pieces list the wrong image asset. 
