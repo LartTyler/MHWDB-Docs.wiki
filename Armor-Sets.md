@@ -1,5 +1,7 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
+    - [Set Bonus](#set-bonus)
+    - [Set Bonus Rank](#set-bonus-rank)
 - [Examples](#examples)
     - [Retrieve all armor sets](#retrieve-all-armor-sets)
     - [Retrieve an armor set by it's ID](#retrieve-an-armor-set-by-its-id)
@@ -19,6 +21,19 @@
 |rank|See [Armor Rank](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#armor-rank)|The rank of the armor set|
 |pieces|Array&lt;[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor)&gt;|An array of armor pieces that are part of the set|
 |bonus|[SetBonus](#set-bonus) object or `null`|An object describing any skills granted by the armor set|
+
+## Set Bonus
+|Field|Type|Description|
+|:---|:---|:---|
+|id|Integer|The ID of the set bonus|
+|name|String|The name of the set bonus|
+|ranks|Array&lt;[SetBonusRank](#set-bonus-rank)&gt;|An array of skills granted by the set bonus|
+
+## Set Bonus Rank
+|Field|Type|Description|
+|:---|:---|:---|
+|pieces|Integer|The number of armor pieces needed to activate the skill|
+|skill|[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)|The skill granted by the rank of the set bonus|
 
 A sample ArmorSet object looks like this (some fields are truncated).
 
@@ -80,19 +95,6 @@ A sample ArmorSet object looks like this (some fields are truncated).
   }
 }
 ```
-
-# Set Bonus
-|Field|Type|Description|
-|:---|:---|:---|
-|id|Integer|The ID of the set bonus|
-|name|String|The name of the set bonus|
-|ranks|Array&lt;[SetBonusRank](#set-bonus-rank)&gt;|An array of skills granted by the set bonus|
-
-# Set Bonus Rank
-|Field|Type|Description|
-|:---|:---|:---|
-|pieces|Integer|The number of armor pieces needed to activate the skill|
-|skill|[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)|The skill granted by the rank of the set bonus|
 
 # Examples
 ### Retrieve all armor sets
