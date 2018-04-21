@@ -26,6 +26,7 @@
 |rank|Enum&lt;[ArmorRank](#armor-rank)&gt;|The rank of the armor piece|
 |rarity|Integer|The armor piece's rarity|
 |defense|See [Defense](#defense)|Defense information for the armor piece|
+|resistances|See [Resistances](#resistances)|Elemental resistance information|
 |attributes|[Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing how the armor affects player attributes|
 |skills|Collection&lt;[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)&gt;|A collection of skills that the armor provides|
 |assets|[ArmorAssets](#armor-assets)|A collection of image assets available for the armor piece|
@@ -40,6 +41,21 @@ A sample Armor object looks like this.
   "type": "head",
   "rank": "low",
   "rarity": 1,
+  "defense": {
+    "base": 2,
+    "max": 38,
+    "augmented": 68
+  },
+  "resistances": {
+    "fire": 2,
+    "water": 0,
+    "ice": 0,
+    "thunder": 0,
+    "dragon": 0
+  },
+  "slots": [
+    
+  ],
   "attributes": {
     "defense": 2,
     "resistFire": 2
@@ -48,12 +64,13 @@ A sample Armor object looks like this.
     {
       "id": 207,
       "slug": "hunger-resistance-rank-1",
-      "skill": 67,
       "level": 1,
       "description": "Extends the time until your stamina cap decreases by 30%.",
       "modifiers": [
         
-      ]
+      ],
+      "skill": 67,
+      "skillName": "Hunger Resistance"
     }
   ],
   "armorSet": {
@@ -81,6 +98,15 @@ A sample Armor object looks like this.
 |base|Integer|The base defense value|
 |max|Integer|The defense value at max level|
 |augmented|Integer|The defense value when augmented|
+
+## Resistances
+|Field|Type|Description|
+|:---|:---|:---|
+|fire|Integer|The armor's fire resistance|
+|water|Integer|The armor's water resistance|
+|ice|Integer|The armor's ice resistance|
+|thunder|Integer|The armor's thunder resistance|
+|dragon|Integer|The armor's dragon resistance|
 
 ## Armor Assets
 |Field|Type|Description|
