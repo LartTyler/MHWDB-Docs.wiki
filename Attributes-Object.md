@@ -50,12 +50,12 @@ An attributes object is a collection of key-value pairs describing attributes in
 |ammoCapacities|See [Ammo Capacities](#ammo-capacities)|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |deviation|See [Deviation](#deviations)|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
 |specialAmmo|See [Special Ammo Types](#special-ammo-types)|Bowgun [Weapons](https://github.com/LartTyler/MHWDB-Docs/wiki/Weapons) Only|
-|defense|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
-|resistFire|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
-|resistWater|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
-|resistIce|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
-|resistThunder|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
-|resistDragon|Integer|[Armor](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor) Only|
+|defense|Integer|**Deprecated!** This field will be removed on May 5th, 2018. Use the [`defense`](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#fields) field on Armor instead|
+|resistFire|Integer|**Deprecated!** This field will be removed on May 5th, 2018. Use the [`resistances`](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#fields) field on Armor instead|
+|resistWater|Integer|**Deprecated!** This field will be removed on May 5th, 2018. Use the [`resistances`](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#fields) field on Armor instead|
+|resistIce|Integer|**Deprecated!** This field will be removed on May 5th, 2018. Use the [`resistances`](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#fields) field on Armor instead|
+|resistThunder|Integer|**Deprecated!** This field will be removed on May 5th, 2018. Use the [`resistances`](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#fields) field on Armor instead|
+|resistDragon|Integer|**Deprecated!** This field will be removed on May 5th, 2018. Use the [`resistances`](https://github.com/LartTyler/MHWDB-Docs/wiki/Armor#fields) field on Armor instead|
 
 ---
 
