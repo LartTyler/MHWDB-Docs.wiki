@@ -1,5 +1,6 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
+    - [Slots](#slots)
     - [Crafting](#crafting)
     - [Material Cost](#material-cost)
     - [Sharpness Information](#sharpness-information)
@@ -28,8 +29,18 @@
 |name|String|The weapon's name|
 |type|Enum&lt;[WeaponType](#weapon-types)&gt;|The type of the weapon|
 |rarity|Integer|The weapon's rarity level|
+|slots|See [Slots](#slots)|Decoration slot information|
 |attributes|See [Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing the attributes of the weapon|
 |crafting|See [Crafting](#crafting)|An object containing crafting information for this weapon|
+
+## Slots
+The `slots` field is an array of objects with the following structure.
+
+|Field|Type|Description|
+|:---|:---|:---|
+|rank|Integer|The rank of the slot|
+
+There may be between 0 and 3 items in the `slots` array, representing the slot layout of the slots on the armor.
 
 ## Crafting
 |Field|Type|Description|
