@@ -24,5 +24,8 @@ I'll be pushing out updates as frequently as I can, with the goal of getting as 
     - This is partially implemented, in the `crafting` field of both `/weapons` endpoints. There will be a more complete method of pulling full upgrade trees coming in the near future.
 - Monster Info (drops, stats, etc.)
 
+## Contributing
+The source code for the backend software can be found at [LartTyler/MHWDB-API](https://github.com/LartTyler/MHWDB-API). If you would like to contribute to the project, please [check out the contributing guide](https://github.com/LartTyler/MHWDB-API/blob/master/.github/CONTRIBUTING.md).
+
 ## Reporting Bugs / Mistakes
 Please use the [issue tracker](https://github.com/LartTyler/MHWDB-Docs/issues) on this repository to report any issues, or to request any new features.
