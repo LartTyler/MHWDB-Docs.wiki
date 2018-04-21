@@ -27,6 +27,7 @@
 |rarity|Integer|The armor piece's rarity|
 |defense|See [Defense](#defense)|Defense information for the armor piece|
 |resistances|See [Resistances](#resistances)|Elemental resistance information|
+|slots|See [Slots](#slots)|Decoration slot information|
 |attributes|[Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing how the armor affects player attributes|
 |skills|Collection&lt;[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)&gt;|A collection of skills that the armor provides|
 |assets|[ArmorAssets](#armor-assets)|A collection of image assets available for the armor piece|
@@ -107,6 +108,15 @@ A sample Armor object looks like this.
 |ice|Integer|The armor's ice resistance|
 |thunder|Integer|The armor's thunder resistance|
 |dragon|Integer|The armor's dragon resistance|
+
+## Slots
+The `slots` field is an array of objects with the following structure.
+
+|Field|Type|Description|
+|:---|:---|:---|
+|rank|Integer|The rank of the slot|
+
+There may be between 0 and 3 items in the `slots` array, representing the slot layout of the slots on the armor.
 
 ## Armor Assets
 |Field|Type|Description|
