@@ -25,6 +25,7 @@
 |type|Enum&lt;[ArmorType](#armor-type)&gt;|The type of the armor piece|
 |rank|Enum&lt;[ArmorRank](#armor-rank)&gt;|The rank of the armor piece|
 |rarity|Integer|The armor piece's rarity|
+|defense|See [Defense](#defense)|Defense information for the armor piece|
 |attributes|[Attributes](https://github.com/LartTyler/MHWDB-Docs/wiki/Attributes-Object)|An object describing how the armor affects player attributes|
 |skills|Collection&lt;[SkillRank](https://github.com/LartTyler/MHWDB-Docs/wiki/Skill-Ranks)&gt;|A collection of skills that the armor provides|
 |assets|[ArmorAssets](#armor-assets)|A collection of image assets available for the armor piece|
@@ -73,6 +74,13 @@ A sample Armor object looks like this.
   }
 }
 ```
+
+## Defense
+|Field|Type|Description|
+|:---|:---|:---|
+|base|Integer|The base defense value|
+|max|Integer|The defense value at max level|
+|augmented|Integer|The defense value when augmented|
 
 ## Armor Assets
 |Field|Type|Description|
