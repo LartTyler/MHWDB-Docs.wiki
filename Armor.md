@@ -1,5 +1,8 @@
 - [Endpoints](#endpoints)
 - [Fields](#fields)
+    - [Defense](#defense)
+    - [Resistances](#resistances)
+    - [Slots](#slots)
     - [Armor Types](#armor-type)
     - [Armor Ranks](#armor-rank)
     - [Armor Assets](#armor-assets)
