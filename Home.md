@@ -20,9 +20,7 @@ The base domain for the API is <https://mhw-db.com>. Both HTTP and HTTPS connect
 I'll be pushing out updates as frequently as I can, with the goal of getting as much information into the API as possible. Whenever I make a change, I'll be posting a new release on this repository's [releases page](https://github.com/LartTyler/MHWDB-Docs/releases). In the future, I'll also be posting updates [to my Twitter account](https://twitter.com/LordCodemonkey), in order to make upcoming changes a bit more visible for people who might not be constantly watching for updates on GitHub.
 
 ### Planned Features
-- Weapon Upgrade Trees
-    - This is partially implemented, in the `crafting` field of both `/weapons` endpoints. There will be a more complete method of pulling full upgrade trees coming in the near future.
-- Monster Info (drops, stats, etc.)
+You can check out what's currently in progress on the project's [Trello board](https://trello.com/b/KRXsLUCs/mhw-api).
 
 ## Contributing
 The source code for the backend software can be found at [LartTyler/MHWDB-API](https://github.com/LartTyler/MHWDB-API). If you would like to contribute to the project, please [check out the contributing guide](https://github.com/LartTyler/MHWDB-API/blob/master/.github/CONTRIBUTING.md).
