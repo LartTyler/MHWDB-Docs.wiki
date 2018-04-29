@@ -1,3 +1,6 @@
+# Important
+The docs wiki is no longer being maintained. For up-to-date documentation, please visit our [GitHub Pages](https://larttyler.github.io/MHWDB-Docs/) site. Thanks!
+
 ## Basic Info
 This API is currently in development. As such, some information may be incomplete or missing. Please feel free to contact me at <tyler@lartonoix.com> with any feedback or requests!
 
